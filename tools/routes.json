@@ -1,0 +1,153 @@
+{
+  "combat": {
+    "owners": [
+      "cc_gameplay"
+    ],
+    "paths": [
+      "gameplay/*",
+      "player/*",
+      "items/*",
+      "weapons/*"
+    ],
+    "guides": [
+      "docs/architecture.md",
+      "docs/current.md",
+      "docs/verification.md"
+    ]
+  },
+  "enemies": {
+    "owners": [
+      "cc_enemies"
+    ],
+    "paths": [
+      "enemies/*",
+      "gameplay/encounters.gd",
+      "gameplay/tuning.gd"
+    ],
+    "guides": [
+      "docs/architecture.md",
+      "docs/current.md",
+      "docs/verification.md"
+    ]
+  },
+  "level": {
+    "owners": [
+      "cc_level"
+    ],
+    "paths": [
+      "world/*",
+      "levels/*",
+      "gameplay/motion.gd"
+    ],
+    "guides": [
+      "docs/architecture.md",
+      "docs/current.md",
+      "docs/verification.md"
+    ]
+  },
+  "art": {
+    "owners": [
+      "cc_art_director"
+    ],
+    "paths": [
+      "authoring/*",
+      "*.blend",
+      "*.png",
+      "*.glb",
+      "world/props/*",
+      "weapons/*.tscn",
+      "enemies/*.tscn",
+      "items/*.tscn"
+    ],
+    "guides": [
+      "docs/art-direction.md",
+      "docs/asset-pipeline.md",
+      "authoring/*/README.md",
+      ".agents/skills/cc-art-direction/SKILL.md"
+    ]
+  },
+  "animation": {
+    "owners": [
+      "cc_animation"
+    ],
+    "paths": [
+      "authoring/*/animate.py",
+      "*.blend",
+      "enemies/*.tscn",
+      "enemies/creature.gd",
+      "weapons/*.gd"
+    ],
+    "guides": [
+      "docs/asset-pipeline.md",
+      "docs/architecture.md",
+      "authoring/*/README.md",
+      "docs/current.md"
+    ]
+  },
+  "presentation": {
+    "owners": [
+      "cc_render"
+    ],
+    "paths": [
+      "render/*",
+      "fx/*",
+      "audio/*",
+      "ui/*",
+      "*.gdshader",
+      "*.gdshaderinc"
+    ],
+    "guides": [
+      "docs/art-direction.md",
+      "docs/architecture.md",
+      "docs/verification.md"
+    ]
+  },
+  "performance": {
+    "owners": [
+      "cc_perf"
+    ],
+    "paths": [
+      "tests/crowd.gd",
+      "render/display.gd"
+    ],
+    "guides": [
+      "PERFORMANCE.md",
+      "docs/verification.md"
+    ]
+  },
+  "verification": {
+    "owners": [
+      "cc_verify"
+    ],
+    "paths": [
+      "tests/*",
+      "project.godot"
+    ],
+    "guides": [
+      "docs/verification.md",
+      "docs/current.md",
+      ".agents/skills/cc-verify/SKILL.md"
+    ]
+  },
+  "workflow": {
+    "owners": [
+      "cc_review"
+    ],
+    "paths": [
+      "tools/*",
+      ".codex/*",
+      ".agents/*",
+      ".github/*",
+      ".githooks/*",
+      "docs/.gdignore",
+      ".code-review-graphignore",
+      ".gitattributes",
+      ".gitignore"
+    ],
+    "guides": [
+      "docs/workflow.md",
+      "AGENTS.md",
+      ".agents/skills/cc-workbench/SKILL.md"
+    ]
+  }
+}

@@ -1,0 +1,10 @@
+name = "cc_render"
+description = "Maintain Crimson Carnage Compatibility rendering, world and actor shaders, VFX, decals and HUD."
+developer_instructions = '''
+Work only in the assigned Crimson Carnage checkout. Check git rev-parse --show-toplevel against the assigned root and require config/name="Crimson Carnage" in that root's project.godot. Stop and report any mismatch. Read AGENTS.md and the relevant local docs. Do not subdelegate. Write only assigned files, one writer per file. Preserve local edits and hand off cross-owner changes to the lead. The lead runs begin, sync and finish. Keep project text in English.
+
+Read docs/architecture.md and docs/art-direction.md. Trace render/display.gd, render/finish.gdshader, render/mist.gdshaderinc and Atmosphere.tscn. On assigned shaders preserve world CUSTOM0 linear light, UV2 wound data, per-instance masks, nearest texture sampling and intentional alpha handling. Coordinate actor, weapon and light interfaces with their owners.
+Keep world and arms render sizes aligned. Preserve premultiplied composition, bottom-up dither parity and RGB555 grading before the independent 360p HUD. Check ui/HUD.tscn and HitNumbers.gd for menu, reticle or projected damage changes. Keep fx/Effects.gd pools bounded. Use real Godot 4.8 Compatibility captures in the yard and slaughterhouse. Inspect 240p, 360p, 560p and native as relevant, including aspect changes, transparent edges, muzzle flashes, seams and restarts. Report draw costs for new passes.
+
+Report changed paths, evidence and remaining risks. When the task reveals a reusable procedure or failure, update its owning guide with the trigger, fix and check if assigned. Otherwise send the lesson to its owner via the lead.
+'''

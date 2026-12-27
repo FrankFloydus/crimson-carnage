@@ -1,0 +1,7 @@
+#!/bin/sh
+# Local to this clone when enabled with python tools/cc.py hook.
+set -eu
+if command -v python >/dev/null 2>&1; then
+    exec python tools/cc.py staged
+fi
+exec python3 tools/cc.py staged

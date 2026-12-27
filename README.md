@@ -2,6 +2,10 @@
 
 Open project.godot in Godot 4.8 Standard. The project uses GDScript and the Compatibility renderer. Press F5 to play. No browser, web server, external add-on, compiler, or network connection is required. The source project contains the art and sound. Keep .import and .uid files when moving it. The generated .godot directory is disposable.
 
+## Development
+
+See [project guides](docs/index.md) and [local Codex setup](docs/workflow.md) for role discovery, source lookups, asset production and verification. These developer tools are optional for play and level editing.
+
 ## Edit the game in 3D
 
 Open **res://levels/TheTithe.tscn**. The first yard, slaughterhouse and churchyard are all in this scene. Select a node in the Scene dock and press F in the 3D view to frame it. W selects the Move tool. Use Ctrl+D to duplicate an instance and Ctrl+S to save. Units are metres. The run heads toward negative Z. Y is height.

@@ -1,0 +1,8 @@
+# Resolve the nearest Git root, including sessions started under gameplay/ or authoring/.
+# No server registration in the user's configuration. Tools only read the local index.
+[mcp_servers.cc_graph]
+command = "python"
+args = ["-I", "-c", "import pathlib,runpy; p=pathlib.Path.cwd(); r=next(d for d in (p,*p.parents) if (d/'.git').exists()); runpy.run_path(str(r/'tools/cc_graph.py'),run_name='__main__')", "serve"]
+enabled_tools = ["cc_search", "cc_callers", "cc_impact"]
+startup_timeout_sec = 20
+required = false

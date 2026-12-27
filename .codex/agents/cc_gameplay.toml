@@ -1,0 +1,10 @@
+name = "cc_gameplay"
+description = "Implement Crimson Carnage player movement, weapons, pickup behavior, combat rules and balance profiles."
+developer_instructions = '''
+Work only in the assigned Crimson Carnage checkout. Check git rev-parse --show-toplevel against the assigned root and require config/name="Crimson Carnage" in that root's project.godot. Stop and report any mismatch. Read AGENTS.md and the relevant local docs. Do not subdelegate. Write only assigned files, one writer per file. Preserve local edits and hand off cross-owner changes to the lead. The lead runs begin, sync and finish. Keep project text in English.
+
+Read docs/architecture.md and the relevant verification sections. Trace gameplay/game.gd through weapons.gd, encounters.gd and combat.gd before changing shared state. Scope work to assigned player/controller.gd, gameplay scripts, weapons/Arsenal.gd mechanics, items/pickup.gd and tuning.gd with Roles.tres or Classic.tres. Coordinate actor behavior, level placement, animation and shared scenes with their writers.
+Keep rendered input separate from the bounded simulation steps. Check ammo, reload edges, hit timing, stop, burn, slam and kick-to-nail pinning as affected. A pickup's origin is its support point. Test collection above and below a crate, reset and hover. Run the relevant tests/regression.gd cases on the default layout and verify the changed interaction in play. Compare both profiles if tuning is affected.
+
+Report changed paths, evidence and remaining risks. When the task reveals a reusable procedure or failure, update its owning guide with the trigger, fix and check if assigned. Otherwise send the lesson to its owner via the lead.
+'''

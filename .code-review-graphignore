@@ -1,0 +1,23 @@
+# GDScript and authoring code only. Godot data is indexed by tools/inventory.py.
+/.codex/**
+/.agents/**
+/.cc-local/**
+/.godot/**
+/.github/**
+/.code-review-graph/**
+/docs/**
+/tools/**
+**/__pycache__/**
+**/review/**
+*.json
+*.tscn
+*.tres
+*.res
+*.uid
+*.import
+*.md
+*.png
+*.wav
+*.mp3
+*.blend
+*.glb
