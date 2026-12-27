@@ -1,0 +1,33 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://world/meshes/Gate_02.res" id="surface"]
+[ext_resource type="Script" path="res://world/Gate.gd" id="gate"]
+[ext_resource type="Material" path="res://world/materials/cold.tres" id="mat_0"]
+
+[sub_resource type="BoxShape3D" id="shape_0"]
+size = Vector3(4.52, 4, 0.44)
+
+[node name="Gate" type="Node3D" groups=["gates"]]
+script = ExtResource("gate")
+metadata/index = 1
+
+[node name="Slide" type="Node3D" parent="."]
+
+[node name="Geometry" type="MeshInstance3D" parent="Slide"]
+mesh = ExtResource("surface")
+cast_shadow = 0
+surface_material_override/0 = ExtResource("mat_0")
+
+[node name="Collision" type="StaticBody3D" parent="Slide"]
+collision_layer = 1
+collision_mask = 1
+metadata/moving = true
+metadata/index = 1
+metadata/kind = "metal"
+
+[node name="Shape" type="CollisionShape3D" parent="Slide/Collision"]
+position = Vector3(0, 2, 0)
+shape = SubResource("shape_0")
+metadata/kind = "metal"
+metadata/moving = true
+metadata/index = 1

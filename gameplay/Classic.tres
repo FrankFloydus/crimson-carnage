@@ -1,0 +1,32 @@
+[gd_resource type="Resource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://gameplay/tuning.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+pistol_body = 35.0
+pistol_head = 63.0
+pistol_interval = 0.169
+pellet_damage = 15.0
+full_distance = 77.0
+falloff_end = 78.0
+minimum_damage = 15.0
+reach = 12.0
+fire_damage = 10.8
+burn_time = 1.35
+burn_dps = 19.0
+speed_multiplier = 1.0
+sweep = 102.0
+cleave = 69.0
+slam = 102.0
+shock = 69.0
+kick = 28.0
+push = 25.0
+opening = 0.0
+wall_window = 0.0
+pin_enabled = false
+head_line = 0.76
+nail_body = 20.0
+nail_head = 36.0
+multiplier = 1.5
+recovery = 0.303

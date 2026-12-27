@@ -1,0 +1,26 @@
+{
+  "Smock": {
+    "texels_per_m": [
+      91.72,
+      101.74,
+      109.32
+    ],
+    "overlap": 0,
+    "degenerate": 0,
+    "triangles": 436,
+    "uv_occupancy": 0.737,
+    "packed_uv_identical": true
+  },
+  "Limbs": {
+    "texels_per_m": [
+      85.58,
+      99.02,
+      109.94
+    ],
+    "overlap": 0,
+    "degenerate": 0,
+    "triangles": 1390,
+    "uv_occupancy": 0.732,
+    "packed_uv_identical": true
+  }
+}

@@ -1,0 +1,41 @@
+[gd_scene format=4 uid="uid://bngqsixehm7cw"]
+
+[ext_resource type="Shader" uid="uid://dsce7sxes2jbk" path="res://enemies/creature.gdshader" id="1_v1wui"]
+[ext_resource type="Texture2D" uid="uid://b2j2smlc8fyxn" path="res://enemies/skins/skinRitual0.png" id="2_1foo7"]
+[ext_resource type="Texture2D" uid="uid://b0ffsvk7hu0eq" path="res://enemies/skins/skinRitual1.png" id="3_v8x1c"]
+[ext_resource type="Texture2D" uid="uid://57hikelrbcre" path="res://enemies/skins/skinRitual2.png" id="4_e88ft"]
+[ext_resource type="Texture2D" uid="uid://pic8f0hjj2rj" path="res://enemies/skins/skinRitual3.png" id="5_i33vi"]
+[ext_resource type="Texture2D" uid="uid://dn65dpg45v24j" path="res://enemies/skins/wounds.png" id="6_3m6d1"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_bchc7"]
+resource_local_to_scene = true
+resource_name = "Cleaver"
+render_priority = 0
+shader = ExtResource("1_v1wui")
+shader_parameter/page_0 = ExtResource("2_1foo7")
+shader_parameter/page_1 = ExtResource("3_v8x1c")
+shader_parameter/page_2 = ExtResource("4_e88ft")
+shader_parameter/page_3 = ExtResource("5_i33vi")
+shader_parameter/specks = ExtResource("6_3m6d1")
+shader_parameter/lighting = Vector3(0.70603126, 0, 0)
+shader_parameter/wounds = 0.0
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_re72q"]
+resource_name = "Hare cleaver"
+_surfaces = [{
+"aabb": AABB(-0.22800002, -0.18499994, -0.030310884, 0.275, 0.99999994, 0.06062177),
+"attribute_data": PackedByteArray("xMTExeF6OD/C9cA+8YPjvneBkj7ExMTF4Xo4Pz4K9z7/6uG++YQcP8TExMVLfj0/Pgr3Pv8H4L47BR4/xMTExUt+PT/C9cA+N2nhvibllT7Hx8fHS349P8L1wD43aeG+JuWVPsfHx8dLfj0/Pgr3Pv8H4L47BR4/x8fHx7WBQj8+Cvc+cEDTvjsFHj/Hx8fHtYFCP8L1wD62CNO+JuWVPp6enp61gUI/wvXAPrYI074m5ZU+np6enrWBQj8+Cvc+cEDTvjsFHj+enp6eH4VHPz4K9z7iW8i++YQcP56enp4fhUc/wvXAPvDCxr53gZI+cnJycuF6OD/C9cA+8MLGvneBkj5ycnJy4Xo4Pz4K9z7iW8i++YQcP3JycnJLfj0/Pgr3PuE+yr62BBs/cnJyckt+PT/C9cA+qt3Ivsgdjz5vb29wS349P8L1wD6q3ci+yB2PPm9vb3BLfj0/Pgr3PuE+yr62BBs/b29vcLWBQj8+Cvc+cAbXvrYEGz9vb29wtYFCP8L1wD4qPte+yB2PPpiYmJm1gUI/wvXAPio+177IHY8+mJiYmbWBQj8+Cvc+cAbXvrYEGz+YmJiZH4VHPz4K9z7/6uG++YQcP5iYmJkfhUc/wvXAPvGD4753gZI+5OTk5GwJOz88Gcg+8YPjvneBkj7k5OTktoQ9P/DzzT43aeG+JuWVPuTk5ORKe0I/8PPNPrYI074m5ZU+5OTk5JT2RD88Gcg+8MLGvneBkj7k5OTkSntCP4Y+wj6q3ci+yB2PPuTk5OS2hD0/hj7CPio+177IHY8+W1tbXGwJOz/E5u8+/+rhvvmEHD9bW1tctoQ9P3rB9T7/B+C+OwUeP1tbW1xKe0I/esH1PnBA0747BR4/W1tbXJT2RD/E5u8+4lvIvvmEHD9bW1tcSntCPxAM6j7hPsq+tgQbP1tbW1y2hD0/EAzqPnAG1762BBs/zMzMzOF6ID8AwvU6cn0Zv6FkKL7MzMzMH4U3PwDC9TovjsW+IAQavszMzMwoDzc/GFE6Pqhaxr4zbJk+zMzMzKs+Iz98FD4+MOgOvwJkrT7MzMzM4XogP+RhKT6RsBm/WsJrPo6Ojo/heiA/AML1OppNFr835DC+jo6Ojx+FNz8AwvU6fy6/vraDIr6Ojo6PKA83PxhROj74+r++aCyVPo6Ojo+rPiM/fBQ+Pli4C783JKk+jo6Oj+F6ID/kYSk+uIAWv8RCYz6tra2t4XogPwDC9TpyfRm/oWQovq2tra3heiA/fBQ+Pi+Oxb4gBBq+ra2trbTIIj98FD4+fy6/vraDIr6tra2ttMgiPwDC9TqaTRa/N+Qwvq2tra3heiA/AML1Oi+Oxb4gBBq+ra2treF6ID98FD4+qFrGvjNsmT6tra2ttMgiP3wUPj74+r++aCyVPq2tra20yCI/AML1On8uv762gyK+ra2treF6ID8AwvU6qFrGvjNsmT6tra2t4XogP3wUPj4w6A6/AmStPq2tra20yCI/fBQ+Pli4C783JKk+ra2trbTIIj8AwvU6+Pq/vmgslT6tra2t4XogPwDC9Tow6A6/AmStPq2tra3heiA/fBQ+PpGwGb9awms+ra2trbTIIj98FD4+uIAWv8RCYz6tra2ttMgiPwDC9TpYuAu/NySpPq2tra3heiA/AML1OpGwGb9awms+ra2treF6ID98FD4+cn0Zv6FkKL6tra2ttMgiP3wUPj6aTRa/N+Qwvq2tra20yCI/AML1OriAFr/EQmM+"),
+"format": 34359742527,
+"index_count": 108,
+"index_data": PackedByteArray("AAABAAIAAAACAAMABAAFAAYABAAGAAcACAAJAAoACAAKAAsADAANAA4ADAAOAA8AEAARABIAEAASABMAFAAVABYAFAAWABcAGAAZABoAGAAaABsAGAAbABwAGAAcAB0AHgAfACAAHgAgACEAHgAhACIAHgAiACMAJAAlACYAJAAmACcAJAAnACgAKQAqACsAKQArACwAKQAsAC0ALgAvADAALgAwADEAMgAzADQAMgA0ADUANgA3ADgANgA4ADkAOgA7ADwAOgA8AD0APgA/AEAAPgBAAEEA"),
+"name": "Hare cleaver",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 66,
+"vertex_data": PackedByteArray("wHQTvWyRbT4AAAAAcBIDvaBwPb4AAAAAcBKDvKBwPb7I7ds8wHSTvGyRbT6ITvg8wHSTvGyRbT6ITvg8cBKDvKBwPb7I7ds8cBKDPKBwPb7I7ds8wHSTPGyRbT6ITvg8wHSTPGyRbT6ITvg8cBKDPKBwPb7I7ds8cBIDPaBwPb4AAAAAwHQTPWyRbT4AAAAAwHQTPWyRbT4AAAAAcBIDPaBwPb4AAAAAcBKDPKBwPb7Q7du8wHSTPGyRbT6ITvi8wHSTPGyRbT6ITvi8cBKDPKBwPb7Q7du8cBKDvKBwPb7Q7du8wHSTvGyRbT6ITvi8wHSTvGyRbT6ITvi8cBKDvKBwPb7Q7du8cBIDvaBwPb4AAAAAwHQTvWyRbT4AAAAAwHQTvWyRbT4AAAAAwHSTvGyRbT6ITvg8wHSTPGyRbT6ITvg8wHQTPWyRbT4AAAAAwHSTPGyRbT6ITvi8wHSTvGyRbT6ITvi8cBIDvaBwPb4AAAAAcBKDvKBwPb7I7ds8cBKDPKBwPb7I7ds8cBIDPaBwPb4AAAAAcBKDPKBwPb7Q7du8cBKDvKBwPb7Q7du8snJovtejUD/gpZs8EINAPTEITD/gpZs86FE4PbBHYT7gpZs8Di0yvnwULj7gpZs81nhpvkI1nj7gpZs8snJovtejUD/opZu8EINAPTEITD/opZu86FE4PbBHYT7opZu8Di0yvnwULj7opZu81nhpvkI1nj7opZu8snJovtejUD/gpZs8EINAPTEITD/gpZs8EINAPTEITD/opZu8snJovtejUD/opZu8EINAPTEITD/gpZs86FE4PbBHYT7gpZs86FE4PbBHYT7opZu8EINAPTEITD/opZu86FE4PbBHYT7gpZs8Di0yvnwULj7gpZs8Di0yvnwULj7opZu86FE4PbBHYT7opZu8Di0yvnwULj7gpZs81nhpvkI1nj7gpZs81nhpvkI1nj7opZu8Di0yvnwULj7opZu81nhpvkI1nj7gpZs8snJovtejUD/gpZs8snJovtejUD/opZu81nhpvkI1nj7opZu8OTA6f2CnmrRFMDt/ZqeTtDkwOn9gp5q0LDA4f1unorT/f/F+734AgP9/8X7vfgCA/3/xfu9+AID/f/F+734AgMXPOn//WBS0ts84f/lYDbTFzzp//1gUtNPPO38FWRy0Of/GT8GmJrQ7/7hPyaYftDn/xk/Bpia0OP/ST7ymLbTx/gAA/X+HgPH+AAD9f4eA8f4AAP1/h4Dx/gAA/X+HgMUAxk/XWKu0xgC2T9BYo7TFAMZP11irtMQA00/dWLG0AID//wAA/78AgP//AAD/vwCA//8AAP+/AID//wAA/78AgP//AAD/vwCA//8AAP+/AID//wAA/78AgP//AAD/vwCA//8AAP+/AID//wAA/78AgP//AAD/vwCA//8AAP+///////9/AID//////38AgP//////fwCA//////9/AID//////38AgP//////fwCA//////9/AID//////38AgP//////fwCA//////9/AIDjhxv4Xwjsw+OHG/hfCOzD44cb+F8I7MPjhxv4Xwjsw43/jn/+f8a/jf+Of/5/xr+N/45//n/Gv43/jn/+f8a/ypfKFwgclrTKl8oXCByWtMqXyhcIHJa0ypfKFwgclrTQIy5ccnMl0NAjLlxycyXQ0CMuXHJzJdDQIy5ccnMl0D8AQID+f9+/PwBAgP5/378/AECA/n/fvz8AQID+f9+/")
+}]
+
+[node name="Cleaver" type="MeshInstance3D" unique_id=426947378]
+material_override = SubResource("ShaderMaterial_bchc7")
+cast_shadow = 0
+mesh = SubResource("ArrayMesh_re72q")

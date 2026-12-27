@@ -1,0 +1,29 @@
+# Godot editor and local builds
+/.godot/
+/build/
+/exports/
+export_credentials.cfg
+*.lnk
+*.tmp
+*.log
+
+# Blender, Python and local secrets
+*.blend[0-9]*
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+!.env.example
+*.p12
+*.pfx
+*.key
+*.pem
+.DS_Store
+Thumbs.db
+
+# Generated developer state, never agent profiles
+/.codex/.local/
+/.code-review-graph/
+/.cc-local/
+/tools/.cache/

@@ -1,0 +1,12 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://world/meshes/Rotor_01.res" id="surface"]
+[ext_resource type="Material" path="res://world/materials/rotor.tres" id="mat_0"]
+
+[node name="Rotor" type="Node3D" groups=["wind_rotor"]]
+rotation = Vector3(0, 1.09, 0)
+
+[node name="Geometry" type="MeshInstance3D" parent="."]
+mesh = ExtResource("surface")
+cast_shadow = 0
+surface_material_override/0 = ExtResource("mat_0")

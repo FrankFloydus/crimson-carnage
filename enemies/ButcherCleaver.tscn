@@ -1,0 +1,41 @@
+[gd_scene format=4]
+
+[ext_resource type="Shader" path="res://enemies/creature.gdshader" id="1_sdgmo"]
+[ext_resource type="Texture2D" path="res://enemies/skins/skinHunt0.png" id="2_xefm6"]
+[ext_resource type="Texture2D" path="res://enemies/skins/skinHunt1.png" id="3_jlcii"]
+[ext_resource type="Texture2D" path="res://enemies/skins/skinSlaughter0.png" id="4_5yyjq"]
+[ext_resource type="Texture2D" path="res://enemies/skins/skinSlaughter1.png" id="5_lwn2v"]
+[ext_resource type="Texture2D" path="res://enemies/skins/wounds.png" id="6_bralb"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_3wj17"]
+resource_local_to_scene = true
+resource_name = "Butcher cleaver"
+render_priority = 0
+shader = ExtResource("1_sdgmo")
+shader_parameter/page_0 = ExtResource("2_xefm6")
+shader_parameter/page_1 = ExtResource("3_jlcii")
+shader_parameter/page_2 = ExtResource("4_5yyjq")
+shader_parameter/page_3 = ExtResource("5_lwn2v")
+shader_parameter/specks = ExtResource("6_bralb")
+shader_parameter/lighting = Vector3(0.7758585, 0, 0)
+shader_parameter/wounds = 0.0
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_bmgwk"]
+resource_name = "Butcher cleaver"
+_surfaces = [{
+"aabb": AABB(-0.22800002, -0.185, -0.030310884, 0.275, 0.99999994, 0.06062177),
+"attribute_data": PackedByteArray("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"),
+"format": 34359742527,
+"index_count": 108,
+"index_data": PackedByteArray("AAABAAIAAwAEAAUABgAHAAgACQAKAAsADAANAA4ADwAQABEAEgATABQAFQAWABcAGAAZABoAGwAcAB0AHgAfACAAIQAiACMAJAAlACYAJwAkACYAKAAnACYAKQAoACYAKgArACwALQAqACwALgAtACwALwAuACwAMAAxADIAMwAwADIANAAzADIANQA2ADcAOAA1ADcAOQA4ADcAOgA7ADwAPQA6ADwAPgA/AEAAQQA+AEAAQgBDAEQARQBCAEQARgBHAEgASQBGAEgASgBLAEwATQBKAEwA"),
+"name": "Butcher cleaver",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 78,
+"vertex_data": PackedByteArray("cBKDvKRwPb7I7ds8cBIDvaRwPb4AAAAAwHQTvWiRbT4AAAAAwHSTvGiRbT6ITvg8cBKDvKRwPb7I7ds8wHQTvWiRbT4AAAAAcBKDPKRwPb7I7ds8cBKDvKRwPb7I7ds8wHSTvGiRbT6ITvg8wHSTPGiRbT6ITvg8cBKDPKRwPb7I7ds8wHSTvGiRbT6ITvg8cBIDPaRwPb4AAAAAcBKDPKRwPb7I7ds8wHSTPGiRbT6ITvg8wHQTPWiRbT4AAAAAcBIDPaRwPb4AAAAAwHSTPGiRbT6ITvg8cBKDPKRwPb7Q7du8cBIDPaRwPb4AAAAAwHQTPWiRbT4AAAAAwHSTPGiRbT6ITvi8cBKDPKRwPb7Q7du8wHQTPWiRbT4AAAAAcBKDvKRwPb7Q7du8cBKDPKRwPb7Q7du8wHSTPGiRbT6ITvi8wHSTvGiRbT6ITvi8cBKDvKRwPb7Q7du8wHSTPGiRbT6ITvi8cBIDvaRwPb4AAAAAcBKDvKRwPb7Q7du8wHSTvGiRbT6ITvi8wHQTvWiRbT4AAAAAcBIDvaRwPb4AAAAAwHSTvGiRbT6ITvi8wHSTPGiRbT6ITvg8wHSTvGiRbT6ITvg8wHQTvWiRbT4AAAAAwHQTPWiRbT4AAAAAwHSTPGiRbT6ITvi8wHSTvGiRbT6ITvi8cBKDPKRwPb7I7ds8cBKDvKRwPb7I7ds8cBIDvaRwPb4AAAAAcBIDPaRwPb4AAAAAcBKDPKRwPb7Q7du8cBKDvKRwPb7Q7du86FE4PaxHYT7gpZs8EINAPTAITD/gpZs8snJovtajUD/gpZs8Di0yvngULj7gpZs81nhpvkA1nj7gpZs86FE4PaxHYT7opZu8EINAPTAITD/opZu8snJovtajUD/opZu8Di0yvngULj7opZu81nhpvkA1nj7opZu8EINAPTAITD/opZu8EINAPTAITD/gpZs8snJovtajUD/gpZs8snJovtajUD/opZu86FE4PaxHYT7opZu86FE4PaxHYT7gpZs8EINAPTAITD/gpZs8EINAPTAITD/opZu8Di0yvngULj7opZu8Di0yvngULj7gpZs86FE4PaxHYT7gpZs86FE4PaxHYT7opZu81nhpvkA1nj7opZu81nhpvkA1nj7gpZs8Di0yvngULj7gpZs8Di0yvngULj7opZu8snJovtajUD/opZu8snJovtajUD/gpZs81nhpvkA1nj7gpZs81nhpvkA1nj7opZu8RjA7f2ankrRGMDt/ZqeStEYwO39mp5K0LTA4f1unobQtMDh/W6ehtC0wOH9bp6G0/3/xfu9+AID/f/F+734AgP9/8X7vfgCA/3/xfu9+AID/f/F+734AgP9/8X7vfgCAts84f/lYDbS2zzh/+VgNtLbPOH/5WA200887fwVZHLTTzzt/BVkctNPPO38FWRy0O/+4T8mmH7Q7/7hPyaYftDv/uE/Jph+0OP/ST7ymLbQ4/9JPvKYttDj/0k+8pi208f4AAP1/h4Dx/gAA/X+HgPH+AAD9f4eA8f4AAP1/h4Dx/gAA/X+HgPH+AAD9f4eAxgC2T9FYpLTGALZP0ViktMYAtk/RWKS0xADTT91YsrTEANNP3ViytMQA00/dWLK0/3///wAA/7//f///AAD/v/9///8AAP+//3///wAA/7//f///AAD/v/9///8AAP+//3///wAA/7//f///AAD/v/9///8AAP+//3///wAA/7//f///AAD/v/9///8AAP+///////9/AID//////38AgP//////fwCA//////9/AID//////38AgP//////fwCA//////9/AID//////38AgP//////fwCA//////9/AIDjhxv4Xwjtw+OHG/hfCO3D44cb+F8I7cPjhxv4Xwjtw43/jn//f8a/jf+Of/9/xr+N/45//3/Gv43/jn//f8a/ypfKFwgclbTKl8oXCByVtMqXyhcIHJW0ypfKFwgclbTQIy9ccnMl0NAjL1xycyXQ0CMvXHJzJdDQIy9ccnMl0EAAQID/f96/QABAgP9/3r9AAECA/3/ev0AAQID/f96/")
+}]
+
+[node name="Cleaver" type="MeshInstance3D" unique_id=1644334649]
+material_override = SubResource("ShaderMaterial_3wj17")
+cast_shadow = 0
+mesh = SubResource("ArrayMesh_bmgwk")

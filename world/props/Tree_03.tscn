@@ -1,0 +1,28 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://world/meshes/Tree_03.res" id="surface"]
+[ext_resource type="Material" path="res://world/materials/beam.tres" id="mat_0"]
+[ext_resource type="Material" path="res://world/materials/dead.tres" id="mat_1"]
+[ext_resource type="Material" path="res://world/materials/grass.tres" id="mat_2"]
+
+[sub_resource type="BoxShape3D" id="shape_0"]
+size = Vector3(0.59, 2.2, 0.52)
+
+[node name="Tree" type="Node3D"]
+
+[node name="Geometry" type="MeshInstance3D" parent="."]
+mesh = ExtResource("surface")
+cast_shadow = 0
+surface_material_override/0 = ExtResource("mat_0")
+surface_material_override/1 = ExtResource("mat_1")
+surface_material_override/2 = ExtResource("mat_2")
+
+[node name="Collision" type="StaticBody3D" parent="."]
+collision_layer = 1
+collision_mask = 1
+metadata/kind = "beam"
+
+[node name="beam_0" type="CollisionShape3D" parent="Collision"]
+position = Vector3(0, 1.1, 0)
+shape = SubResource("shape_0")
+metadata/kind = "beam"

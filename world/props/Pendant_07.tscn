@@ -1,0 +1,26 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://world/Lamp.gd" id="lamp"]
+[ext_resource type="ArrayMesh" path="res://world/meshes/Pendant_07.res" id="surface"]
+[ext_resource type="Material" path="res://world/materials/foundryLamp.tres" id="mat_0"]
+[ext_resource type="Material" path="res://world/materials/metal.tres" id="mat_1"]
+[ext_resource type="Material" path="res://world/materials/light.tres" id="mat_2"]
+[ext_resource type="Material" path="res://world/materials/beamfx.tres" id="mat_3"]
+
+[node name="Pendant" type="Node3D"]
+script = ExtResource("lamp")
+light_color = Color(1, 0.25, 0.071, 1)
+intensity = 3.8
+radius = 9.74
+
+[node name="Geometry" type="MeshInstance3D" parent="."]
+mesh = ExtResource("surface")
+cast_shadow = 0
+surface_material_override/0 = ExtResource("mat_0")
+surface_material_override/1 = ExtResource("mat_1")
+surface_material_override/2 = ExtResource("mat_2")
+surface_material_override/3 = ExtResource("mat_3")
+
+[node name="Source" type="Marker3D" parent="." groups=["level_lights"]]
+position = Vector3(0, -0.6, 0)
+metadata/index = 10

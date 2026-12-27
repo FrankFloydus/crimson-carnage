@@ -1,0 +1,8 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+TheTithe: 11/11 Butchers equipped.
+Procedural blade min Y (m): idle 0.2151, walk 0.1523, attack 0.2234, recovery 0.2151, hit 0.2151. Attack max Z 2.0058 m at 1.000.
+AnimationPlayer blade min Y (m): idle 0.2151, walk 0.1523, attack 0.2234, recovery 0.1563, hit 0.2151. Attack max Z 2.1089 m at 1.000.
+Procedural edited grip: 1 Gib_iron, 1 world geometry matches, max vertex error 0.00000000 m.
+AnimationPlayer edited grip: 1 Gib_iron, 1 world geometry matches, max vertex error 0.00000000 m.
+Butcher: 261 samples, max grip drift 0.00000109, 0 failures.

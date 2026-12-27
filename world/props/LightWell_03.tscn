@@ -1,0 +1,22 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://world/Lamp.gd" id="lamp"]
+[ext_resource type="ArrayMesh" path="res://world/meshes/LightWell_03.res" id="surface"]
+[ext_resource type="Material" path="res://world/materials/window.tres" id="mat_0"]
+[ext_resource type="Material" path="res://world/materials/beamfx.tres" id="mat_1"]
+
+[node name="LightWell" type="Node3D"]
+script = ExtResource("lamp")
+light_color = Color(0.45, 0.58, 0.67, 1)
+intensity = 2.52
+radius = 8
+
+[node name="Geometry" type="MeshInstance3D" parent="."]
+mesh = ExtResource("surface")
+cast_shadow = 0
+surface_material_override/0 = ExtResource("mat_0")
+surface_material_override/1 = ExtResource("mat_1")
+
+[node name="Source" type="Marker3D" parent="." groups=["level_lights"]]
+position = Vector3(-1.962, -0.61, -0.05)
+metadata/index = 6

@@ -1,0 +1,37 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://weapons/Arsenal.gd" id="1"]
+[ext_resource type="PackedScene" path="res://weapons/Pistol.tscn" id="2"]
+[ext_resource type="PackedScene" path="res://weapons/Shotgun.tscn" id="3"]
+[ext_resource type="PackedScene" path="res://weapons/Flamethrower.tscn" id="4"]
+[ext_resource type="PackedScene" path="res://weapons/Mace.tscn" id="5"]
+[ext_resource type="PackedScene" path="res://weapons/Nailer.tscn" id="6"]
+[ext_resource type="PackedScene" path="res://weapons/Kick.tscn" id="7"]
+
+[node name="Arsenal" type="Node3D"]
+script = ExtResource("1")
+
+[node name="Camera3D" type="Camera3D" parent="."]
+current = true
+fov = 60.0
+near = 0.005
+far = 6.4
+
+[node name="Pistol" parent="." instance=ExtResource("2")]
+visible = false
+
+[node name="Shotgun" parent="." instance=ExtResource("3")]
+
+[node name="Flamethrower" parent="." instance=ExtResource("4")]
+visible = false
+
+[node name="Mace" parent="." instance=ExtResource("5")]
+visible = false
+
+[node name="Nailer" parent="." instance=ExtResource("6")]
+visible = false
+
+[node name="Kick" parent="." instance=ExtResource("7")]
+visible = false
+
+[node name="Effects" type="Node3D" parent="."]

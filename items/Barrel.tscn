@@ -1,0 +1,24 @@
+[gd_scene load_steps=7 format=3]
+
+[ext_resource type="Script" path="res://items/pickup.gd" id="1"]
+[ext_resource type="Shader" path="res://items/skin.gdshader" id="2"]
+[ext_resource type="Texture2D" path="res://items/kit.png" id="3"]
+[ext_resource type="ArrayMesh" path="res://items/drum.res" id="4"]
+[ext_resource type="PackedScene" path="res://items/Shadow.tscn" id="5"]
+[sub_resource type="ShaderMaterial" id="skin"]
+shader = ExtResource("2")
+shader_parameter/skin = ExtResource("3")
+shader_parameter/value = 0.61
+
+[node name="Barrel" type="Node3D" groups=["supplies"]]
+script = ExtResource("1")
+kind = "drum"
+quantity = 1
+
+[node name="Model" type="MeshInstance3D" parent="."]
+position = Vector3(0, 0.012, 0)
+mesh = ExtResource("4")
+material_override = SubResource("skin")
+cast_shadow = 0
+
+[node name="Contact" parent="." instance=ExtResource("5")]

@@ -1,0 +1,33 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://world/meshes/Column_05.res" id="surface"]
+[ext_resource type="Material" path="res://world/materials/metal.tres" id="mat_0"]
+[ext_resource type="Material" path="res://world/materials/stone.tres" id="mat_1"]
+
+[sub_resource type="BoxShape3D" id="shape_0"]
+size = Vector3(0.78, 7.24, 0.8)
+
+[sub_resource type="BoxShape3D" id="shape_1"]
+size = Vector3(1.11, 1.96, 1.15)
+
+[node name="Column" type="Node3D"]
+
+[node name="Geometry" type="MeshInstance3D" parent="."]
+mesh = ExtResource("surface")
+cast_shadow = 0
+surface_material_override/0 = ExtResource("mat_0")
+surface_material_override/1 = ExtResource("mat_1")
+
+[node name="Collision" type="StaticBody3D" parent="."]
+collision_layer = 1
+collision_mask = 1
+
+[node name="stone_0" type="CollisionShape3D" parent="Collision"]
+position = Vector3(0, 3.61, 0)
+shape = SubResource("shape_0")
+metadata/kind = "stone"
+
+[node name="metal_1" type="CollisionShape3D" parent="Collision"]
+position = Vector3(0, 0.98, 0)
+shape = SubResource("shape_1")
+metadata/kind = "metal"

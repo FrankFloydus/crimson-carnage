@@ -1,0 +1,30 @@
+[gd_scene format=3 uid="uid://bbq42qifa2nja"]
+
+[ext_resource type="Shader" uid="uid://c34vi13xjr2eb" path="res://render/sky.gdshader" id="1"]
+[ext_resource type="Texture2D" uid="uid://bjdo4ws21e7gs" path="res://render/env_skyL.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://cgx60ypif05j8" path="res://render/env_skyR.png" id="3"]
+
+[sub_resource type="ShaderMaterial" id="material"]
+shader = ExtResource("1")
+shader_parameter/west = ExtResource("2")
+shader_parameter/east = ExtResource("3")
+shader_parameter/time_of_night = 0.0
+
+[sub_resource type="Sky" id="sky"]
+sky_material = SubResource("material")
+radiance_size = 0
+
+[sub_resource type="Environment" id="environment"]
+background_mode = 2
+sky = SubResource("sky")
+ambient_light_source = 2
+ambient_light_color = Color(0.66, 0.65, 0.65, 1)
+reflected_light_source = 1
+tonemap_mode = 4
+fog_enabled = true
+fog_light_color = Color(0.259, 0.208, 0.231, 1)
+fog_density = 0.011
+fog_sky_affect = 0.0
+
+[node name="Atmosphere" type="WorldEnvironment" unique_id=140399226]
+environment = SubResource("environment")

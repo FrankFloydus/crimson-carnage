@@ -1,0 +1,169 @@
+[gd_scene format=3]
+
+[ext_resource type="Material" path="res://weapons/materials/Belt.tres" id="1_o0jpa"]
+[ext_resource type="ArrayMesh" path="res://weapons/meshes/Nailer_Guide.res" id="2_0n28s"]
+[ext_resource type="Material" path="res://weapons/materials/Links.tres" id="3_h7nwa"]
+[ext_resource type="ArrayMesh" path="res://weapons/meshes/Nailer_Strip.res" id="4_cxiw7"]
+[ext_resource type="Material" path="res://weapons/materials/Nailer.tres" id="5_l5qvx"]
+[ext_resource type="ArrayMesh" path="res://weapons/meshes/Nailer_Receiver.res" id="6_vksl1"]
+[ext_resource type="ArrayMesh" path="res://weapons/meshes/Nailer_Piston.res" id="7_6rkvo"]
+[ext_resource type="Material" path="res://weapons/materials/Hose.tres" id="8_elafx"]
+[ext_resource type="ArrayMesh" path="res://weapons/meshes/Nailer_Hose.res" id="9_lb4f2"]
+[ext_resource type="ArrayMesh" path="res://weapons/meshes/Nailer_Tank.res" id="10_x8j88"]
+[ext_resource type="Material" path="res://weapons/materials/Hands.tres" id="11_xaxn0"]
+[ext_resource type="ArrayMesh" path="res://weapons/meshes/Nailer_Glove.res" id="12_3pdh6"]
+
+[sub_resource type="Animation" id="Animation_2kp3i"]
+resource_name = "Fire"
+length = 0.1
+step = 0.008333334
+tracks/0/type = "position_3d"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Grip")
+tracks/0/interp = 1
+tracks/0/loop_wrap = false
+tracks/0/keys = PackedFloat32Array(0, 1, 0.213, -0.145, -0.34688, 0.0125, 1, 0.213, -0.145, -0.3468839, 0.016667, 1, 0.213, -0.145, -0.3472016, 0.020833, 1, 0.213, -0.145, -0.3479637, 0.029167, 1, 0.213, -0.145, -0.3504578, 0.055, 1, 0.213, -0.145, -0.3605967, 0.058333, 1, 0.213, -0.145, -0.3615801, 0.062, 1, 0.213, -0.145, -0.3620824, 0.070833, 1, 0.213, -0.145, -0.3618097, 0.0875, 1, 0.213, -0.145, -0.3600588, 0.1, 1, 0.213, -0.145, -0.36)
+tracks/1/type = "rotation_3d"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Grip")
+tracks/1/interp = 1
+tracks/1/loop_wrap = false
+tracks/1/keys = PackedFloat32Array(0, 1, 0.0392773, 0.0666141, 0.0082902, 0.996971, 0.020833, 1, 0.039345503, 0.06662611, 0.008911601, 0.9969622, 0.055, 1, 0.0401462, 0.0667645, 0.0161541, 0.9968299, 0.062, 1, 0.040241, 0.0667807, 0.0170057, 0.9968108, 0.1, 1, 0.040108103, 0.06675801, 0.015812103, 0.99683744)
+tracks/2/type = "position_3d"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Grip/Piston")
+tracks/2/interp = 1
+tracks/2/loop_wrap = false
+tracks/2/keys = PackedFloat32Array(0, 1, 0, 0, 0.069, 0.004167, 1, 0, 0, 0.0707686, 0.009, 1, 0, 0, 0.0718153, 0.0125, 1, 0, 0, 0.0713136, 0.016667, 1, 0, 0, 0.068678, 0.020833, 1, 0, 0, 0.0642813, 0.025, 1, 0, 0, 0.0585984, 0.029167, 1, 0, 0, 0.0520676, 0.044, 1, 0, 0, 0.0269753, 0.05, 1, 0, 0, 0.0177412, 0.055, 1, 0, 0, 0.0110747, 0.058333, 1, 0, 0, 0.007324, 0.0625, 1, 0, 0, 0.0036022, 0.066667, 1, 0, 0, 0.0011685, 0.070833, 1, 0, 0, 0.0002693, 0.1, 1, 0, 0, 0)
+tracks/3/type = "position_3d"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Grip/Tank")
+tracks/3/interp = 1
+tracks/3/loop_wrap = false
+tracks/3/keys = PackedFloat32Array(0, 1, 0, 0, 0.0083, 0.004167, 1, 0, 0.0013442, 0.0107053, 0.008333, 1, 0, 0.0020777, 0.012018, 0.0125, 1, 0, 0.0022408, 0.0122335, 0.016667, 1, 0, 0.0019627, 0.0114628, 0.020833, 1, 0, 0.0014151, 0.0100407, 0.033333, 1, 0, -0.0002978, 0.0049352, 0.0375, 1, 0, -0.0005811, 0.0036111, 0.045833, 1, 0, -0.000636, 0.0018544, 0.055, 1, 0, -0.0002578, 0.0009116, 0.066667, 1, 0, 0.0001555, 0.0003942, 0.1, 1, 0, 0, 0)
+
+[sub_resource type="Animation" id="Animation_k5lsr"]
+resource_name = "RESET"
+length = 0.001
+step = 0.008333334
+tracks/0/type = "position_3d"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Grip")
+tracks/0/interp = 1
+tracks/0/loop_wrap = false
+tracks/0/keys = PackedFloat32Array(0, 1, 0.213, -0.145, -0.36)
+tracks/1/type = "rotation_3d"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Grip")
+tracks/1/interp = 1
+tracks/1/loop_wrap = false
+tracks/1/keys = PackedFloat32Array(0, 1, 0.040108103, 0.06675801, 0.015812103, 0.99683744)
+tracks/2/type = "position_3d"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Grip/Piston")
+tracks/2/interp = 1
+tracks/2/loop_wrap = false
+tracks/2/keys = PackedFloat32Array(0, 1, 0, 0, 0)
+tracks/3/type = "position_3d"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Grip/Tank")
+tracks/3/interp = 1
+tracks/3/loop_wrap = false
+tracks/3/keys = PackedFloat32Array(0, 1, 0, 0, 0)
+
+[sub_resource type="Animation" id="Animation_qf7dq"]
+resource_name = "Release"
+length = 0.25
+step = 0.008333334
+tracks/0/type = "position_3d"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Grip")
+tracks/0/interp = 1
+tracks/0/loop_wrap = false
+tracks/0/keys = PackedFloat32Array(0, 1, 0.213, -0.145, -0.36, 0.008333, 1, 0.213, -0.1455634, -0.36, 0.012, 1, 0.213, -0.1461105, -0.36, 0.041667, 1, 0.213, -0.152755, -0.36, 0.05, 1, 0.213, -0.1538881, -0.36, 0.055, 1, 0.213, -0.1541, -0.36, 0.083333, 1, 0.213, -0.1540477, -0.36, 0.1, 1, 0.213, -0.1535784, -0.36, 0.125, 1, 0.213, -0.152169, -0.36, 0.183333, 1, 0.213, -0.1475577, -0.36, 0.208333, 1, 0.213, -0.1459288, -0.36, 0.225, 1, 0.213, -0.1452401, -0.36, 0.25, 1, 0.213, -0.145, -0.36)
+tracks/1/type = "rotation_3d"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Grip")
+tracks/1/interp = 1
+tracks/1/loop_wrap = false
+tracks/1/keys = PackedFloat32Array(0, 1, 0.040108103, 0.06675801, 0.015812103, 0.99683744, 0.008333, 1, 0.0404428, 0.0666265, 0.0181463, 0.9967929, 0.012, 1, 0.0407676, 0.0664977, 0.0204132, 0.9967444, 0.016667, 1, 0.041295305, 0.06628571, 0.024100104, 0.9966545, 0.033333, 1, 0.043644503, 0.06530221, 0.040563602, 0.9960851, 0.044, 1, 0.0449252, 0.0647382, 0.0495771, 0.995657, 0.05, 1, 0.0453561, 0.0645439, 0.0526161, 0.9954941, 0.058333, 1, 0.0454804, 0.0644875, 0.053493, 0.9954453, 0.083333, 1, 0.045449704, 0.06450151, 0.05327651, 0.99545753, 0.108333, 1, 0.0449458, 0.064729, 0.0497221, 0.9956494, 0.133333, 1, 0.0439928, 0.0651507, 0.0430122, 0.9959769, 0.183333, 1, 0.0416254, 0.0661514, 0.0264081, 0.9965912, 0.2, 1, 0.0409431, 0.0664275, 0.0216389, 0.996716, 0.225, 1, 0.0402508, 0.0667021, 0.016807, 0.9968191, 0.25, 1, 0.040108103, 0.06675801, 0.015812103, 0.99683744)
+tracks/2/type = "position_3d"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Grip/Piston")
+tracks/2/interp = 1
+tracks/2/loop_wrap = false
+tracks/2/keys = PackedFloat32Array(0, 1, 0, 0, 0)
+tracks/3/type = "position_3d"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Grip/Tank")
+tracks/3/interp = 1
+tracks/3/loop_wrap = false
+tracks/3/keys = PackedFloat32Array(0, 1, 0, 0, 0)
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_jvkkd"]
+_data = {
+&"Fire": SubResource("Animation_2kp3i"),
+&"RESET": SubResource("Animation_k5lsr"),
+&"Release": SubResource("Animation_qf7dq")
+}
+
+[node name="Nailer" type="Node3D" unique_id=711017191]
+
+[node name="Grip" type="Node3D" parent="." unique_id=590172512]
+transform = Transform3D(0.9905867, -0.02616911, 0.13436212, 0.036879256, 0.99628264, -0.077851325, -0.13182534, 0.082073666, 0.98786944, 0.213, -0.145, -0.36)
+
+[node name="Guide" type="MeshInstance3D" parent="Grip" unique_id=1034418819]
+material_override = ExtResource("1_o0jpa")
+cast_shadow = 0
+mesh = ExtResource("2_0n28s")
+
+[node name="Strip" type="MeshInstance3D" parent="Grip" unique_id=14046276]
+material_override = ExtResource("3_h7nwa")
+cast_shadow = 0
+extra_cull_margin = 0.45
+mesh = ExtResource("4_cxiw7")
+
+[node name="Receiver" type="MeshInstance3D" parent="Grip" unique_id=752576962]
+material_override = ExtResource("5_l5qvx")
+cast_shadow = 0
+mesh = ExtResource("6_vksl1")
+
+[node name="Piston" type="MeshInstance3D" parent="Grip" unique_id=1858453497]
+material_override = ExtResource("5_l5qvx")
+cast_shadow = 0
+mesh = ExtResource("7_6rkvo")
+
+[node name="Hose" type="MeshInstance3D" parent="Grip" unique_id=1611272414]
+material_override = ExtResource("8_elafx")
+cast_shadow = 0
+extra_cull_margin = 0.45
+mesh = ExtResource("9_lb4f2")
+
+[node name="Tank" type="MeshInstance3D" parent="Grip" unique_id=802562195]
+material_override = ExtResource("5_l5qvx")
+cast_shadow = 0
+mesh = ExtResource("10_x8j88")
+
+[node name="Glove" type="MeshInstance3D" parent="Grip" unique_id=1599398305]
+material_override = ExtResource("11_xaxn0")
+cast_shadow = 0
+mesh = ExtResource("12_3pdh6")
+
+[node name="Muzzle" type="Marker3D" parent="Grip" unique_id=2068721447]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.022, -0.68)
+gizmo_extents = 0.04
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=795477787]
+libraries/ = SubResource("AnimationLibrary_jvkkd")

@@ -1,0 +1,842 @@
+[gd_scene format=3 uid="uid://odlorqtusqio"]
+
+[ext_resource type="PackedScene" path="res://items/Shells.tscn" id="ammo"]
+[ext_resource type="PackedScene" path="res://world/Level.tscn" id="architecture"]
+[ext_resource type="PackedScene" path="res://audio/Sound.tscn" id="audio"]
+[ext_resource type="PackedScene" path="res://enemies/bishop.tscn" id="bishop"]
+[ext_resource type="PackedScene" path="res://enemies/boar.tscn" id="boar"]
+[ext_resource type="PackedScene" path="res://enemies/butcher.tscn" id="butcher"]
+[ext_resource type="Resource" path="res://gameplay/Classic.tres" id="classic"]
+[ext_resource type="PackedScene" path="res://items/Barrel.tscn" id="drum"]
+[ext_resource type="PackedScene" path="res://items/Fuel.tscn" id="fuel"]
+[ext_resource type="PackedScene" path="res://fx/Effects.tscn" id="fx"]
+[ext_resource type="PackedScene" uid="uid://fivlqs2f6jex" path="res://enemies/hare.tscn" id="hare"]
+[ext_resource type="PackedScene" path="res://items/FirstAid.tscn" id="med"]
+[ext_resource type="PackedScene" path="res://items/Nails.tscn" id="nails"]
+[ext_resource type="PackedScene" path="res://player/Player.tscn" id="player"]
+[ext_resource type="Resource" path="res://gameplay/Roles.tres" id="roles"]
+[ext_resource type="Script" uid="uid://2n4bjvbmb1bj" path="res://gameplay/game.gd" id="script"]
+[ext_resource type="PackedScene" path="res://render/Atmosphere.tscn" id="sky"]
+[ext_resource type="PackedScene" path="res://enemies/watcher.tscn" id="watcher"]
+[ext_resource type="PackedScene" path="res://enemies/wraith.tscn" id="wraith"]
+
+[node name="TheTithe" type="Node3D" unique_id=178725857]
+script = ExtResource("script")
+rules = ExtResource("roles")
+classic = ExtResource("classic")
+
+[node name="Atmosphere" parent="." unique_id=2006900559 instance=ExtResource("sky")]
+
+[node name="Architecture" parent="." unique_id=1975822743 instance=ExtResource("architecture")]
+
+[node name="Farm_01" parent="Architecture/Architecture" index="0"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 6)
+
+[node name="Abattoir_01" parent="Architecture/Architecture" index="1"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -28)
+
+[node name="Chapel_01" parent="Architecture/Architecture" index="2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -66)
+
+[node name="Forest_01" parent="Architecture/Architecture" index="3"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -31)
+
+[node name="GateFrame_01" parent="Architecture/Doors" index="0"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -11)
+
+[node name="Gate_01" parent="Architecture/Doors" index="1"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -11)
+
+[node name="GateFrame_02" parent="Architecture/Doors" index="2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 0, -45)
+
+[node name="Gate_02" parent="Architecture/Doors" index="3"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 0, -45)
+
+[node name="Pendant_01" parent="Architecture/Farm/Lights" index="0"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 4.37, -8.82)
+
+[node name="Pendant_02" parent="Architecture/Farm/Lights" index="1"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.47, 5.13, 3.7)
+
+[node name="Pendant_03" parent="Architecture/Farm/Lights" index="2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.43, 5.78, 6.5)
+
+[node name="Cross_01" parent="Architecture/Farm/Structures" index="0"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 12.53, -10.65)
+
+[node name="Rotor_01" parent="Architecture/Farm/Structures" index="1"]
+transform = Transform3D(0.46248534, 0, 0.88662696, 0, 1, 0, -0.88662696, 0, 0.46248534, -20.5, 13, 6)
+
+[node name="LoadingDeck_01" parent="Architecture/Farm/Structures" index="2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.44, 0, -1)
+
+[node name="Ramp_01" parent="Architecture/Farm/Structures" index="3"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.44, 0, 8.2)
+
+[node name="LoadingDeck_02" parent="Architecture/Farm/Structures" index="4"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.21, 0, -1.34)
+
+[node name="Ramp_02" parent="Architecture/Farm/Structures" index="5"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.21, 0, 6.1)
+
+[node name="UtilityPost_01" parent="Architecture/Farm/Structures" index="6"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.4, 0, 6.5)
+
+[node name="UtilityPost_02" parent="Architecture/Farm/Structures" index="7"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.8, 0, -5.7)
+
+[node name="UtilityPost_03" parent="Architecture/Farm/Structures" index="8"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11, 0, 18)
+
+[node name="UtilityPost_04" parent="Architecture/Farm/Structures" index="9"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13, 0, 17)
+
+[node name="Cable_01" parent="Architecture/Farm/Cables" index="0"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.88, 6.52, 18)
+
+[node name="Cable_02" parent="Architecture/Farm/Cables" index="1"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.28, 6.52, 6.5)
+
+[node name="Cable_03" parent="Architecture/Farm/Cables" index="2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.92, 6.52, -5.7)
+
+[node name="Cable_04" parent="Architecture/Farm/Cables" index="3"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10.03, 6.52, 18)
+
+[node name="Cable_05" parent="Architecture/Farm/Cables" index="4"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.43, 6.52, 6.5)
+
+[node name="Cable_06" parent="Architecture/Farm/Cables" index="5"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.77, 6.52, -5.7)
+
+[node name="Tree_01" parent="Architecture/Farm/Foliage" index="0"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.8, 0, -6.14)
+
+[node name="Tree_02" parent="Architecture/Farm/Foliage" index="1"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.5, 0, 10.7)
+
+[node name="Tree_03" parent="Architecture/Farm/Foliage" index="2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.6, 0, 14.7)
+
+[node name="Weeds_01" parent="Architecture/Farm/Foliage" index="3"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5, 0, 2)
+
+[node name="Weeds_02" parent="Architecture/Farm/Foliage" index="4"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 0, 6)
+
+[node name="Weeds_03" parent="Architecture/Farm/Foliage" index="5"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8, 0, 6)
+
+[node name="Weeds_04" parent="Architecture/Farm/Foliage" index="6"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 0, 12)
+
+[node name="Weeds_05" parent="Architecture/Farm/Foliage" index="7"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11, 0, 10)
+
+[node name="Weeds_06" parent="Architecture/Farm/Foliage" index="8"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3, 0, -9)
+
+[node name="Weeds_07" parent="Architecture/Farm/Foliage" index="9"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9, 0, -8)
+
+[node name="Weeds_08" parent="Architecture/Farm/Foliage" index="10"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 0, 20)
+
+[node name="Weeds_09" parent="Architecture/Farm/Foliage" index="11"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7, 0, 20)
+
+[node name="Weeds_10" parent="Architecture/Farm/Foliage" index="12"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, 21)
+
+[node name="Weeds_11" parent="Architecture/Farm/Foliage" index="13"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14, 0, 16)
+
+[node name="Weeds_12" parent="Architecture/Farm/Foliage" index="14"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 9)
+
+[node name="Weeds_13" parent="Architecture/Farm/Foliage" index="15"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6, 0, 14)
+
+[node name="Crate_01" parent="Architecture/Farm/Crates" index="0"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5, 0, 2)
+
+[node name="Crate_02" parent="Architecture/Farm/Crates" index="1"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.7, 0, 2)
+
+[node name="Crate_03" parent="Architecture/Farm/Crates" index="2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.7, 1.7, 2)
+
+[node name="Crate_04" parent="Architecture/Farm/Crates" index="3"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.5, 0, 6)
+
+[node name="Crate_05" parent="Architecture/Farm/Crates" index="4"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.2, 0, 6)
+
+[node name="Crate_06" parent="Architecture/Farm/Crates" index="5"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 0, -8)
+
+[node name="Crate_07" parent="Architecture/Farm/Crates" index="6"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 0, -8)
+
+[node name="Crate_08" parent="Architecture/Farm/Crates" index="7"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14, 0, 21)
+
+[node name="Crate_09" parent="Architecture/Farm/Crates" index="8"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14, 1.7, 21)
+
+[node name="Crate_10" parent="Architecture/Farm/Crates" index="9"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11, 0, 21)
+
+[node name="Crate_11" parent="Architecture/Farm/Crates" index="10"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13, 0, -7)
+
+[node name="BloodPool_01" parent="Architecture/Farm/Stains" index="0"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 0, 9)
+
+[node name="BloodPool_02" parent="Architecture/Farm/Stains" index="1"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, 0, 4)
+
+[node name="BloodPool_03" parent="Architecture/Farm/Stains" index="2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8, 0, -6)
+
+[node name="Tower_01" parent="Architecture/Abattoir/Structures" index="0"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.9, 0, -12.7)
+
+[node name="GrainSilo_01" parent="Architecture/Abattoir/Structures" index="1"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16.1, 0, -15)
+
+[node name="GrainSilo_02" parent="Architecture/Abattoir/Structures" index="2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -21, 0, -17.4)
+
+[node name="Window_01" parent="Architecture/Abattoir/Structures" index="3"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -15.962, 5.41, -18.95)
+
+[node name="Window_02" parent="Architecture/Abattoir/Structures" index="4"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -15.962, 5.41, -25.95)
+
+[node name="Window_03" parent="Architecture/Abattoir/Structures" index="5"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -15.962, 5.41, -32.95)
+
+[node name="Window_04" parent="Architecture/Abattoir/Structures" index="6"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -15.962, 5.41, -39.95)
+
+[node name="LoadingDeck_03" parent="Architecture/Abattoir/Structures" index="7"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.61, 0, -28)
+
+[node name="Ramp_03" parent="Architecture/Abattoir/Structures" index="8"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.61, 0, -17.5)
+
+[node name="Ramp_04" parent="Architecture/Abattoir/Structures" index="9"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.61, 0, -38.5)
+
+[node name="ColdRoom_01" parent="Architecture/Abattoir/Structures" index="10"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.74, 0, -26.35)
+
+[node name="Column_01" parent="Architecture/Abattoir/Structures" index="11"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5, 0, -16)
+
+[node name="Column_02" parent="Architecture/Abattoir/Structures" index="12"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5, 0, -31)
+
+[node name="Column_03" parent="Architecture/Abattoir/Structures" index="13"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5, 0, -40)
+
+[node name="Column_04" parent="Architecture/Abattoir/Structures" index="14"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.8, 0, -16)
+
+[node name="Column_05" parent="Architecture/Abattoir/Structures" index="15"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.8, 0, -31)
+
+[node name="Column_06" parent="Architecture/Abattoir/Structures" index="16"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.8, 0, -40)
+
+[node name="Pendant_04" parent="Architecture/Abattoir/Lights" index="0"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 4.37, -42.82)
+
+[node name="LightWell_01" parent="Architecture/Abattoir/Lights" index="1"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 15.962, 5.41, -18.95)
+radius = 8.0
+
+[node name="LightWell_02" parent="Architecture/Abattoir/Lights" index="2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 15.962, 5.41, -25.95)
+radius = 8.0
+
+[node name="LightWell_03" parent="Architecture/Abattoir/Lights" index="3"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 15.962, 5.41, -32.95)
+radius = 8.0
+
+[node name="LightWell_04" parent="Architecture/Abattoir/Lights" index="4"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 15.962, 5.41, -39.95)
+radius = 8.0
+
+[node name="Pendant_05" parent="Architecture/Abattoir/Lights" index="5"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.83, 3.6, -26.5)
+
+[node name="Pendant_06" parent="Architecture/Abattoir/Lights" index="6"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 6.06, -18)
+
+[node name="Pendant_07" parent="Architecture/Abattoir/Lights" index="7"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 6.06, -32)
+
+[node name="Pendant_08" parent="Architecture/Abattoir/Lights" index="8"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 6.06, -39)
+
+[node name="CuttingTable_01" parent="Architecture/Abattoir/Butchery" index="0"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.24, 0, -21.5)
+
+[node name="Carcass_01" parent="Architecture/Abattoir/Butchery" index="1"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.59, 6.75, -21.5)
+
+[node name="Carcass_02" parent="Architecture/Abattoir/Butchery" index="2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.07, 6.75, -21.5)
+
+[node name="CuttingTable_02" parent="Architecture/Abattoir/Butchery" index="3"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.8, 0, -34.5)
+
+[node name="Carcass_03" parent="Architecture/Abattoir/Butchery" index="4"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.97, 6.75, -34.5)
+
+[node name="Carcass_04" parent="Architecture/Abattoir/Butchery" index="5"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.63, 6.75, -34.5)
+
+[node name="Hook_01" parent="Architecture/Abattoir/Butchery" index="6"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 6.75, -19)
+
+[node name="Hook_02" parent="Architecture/Abattoir/Butchery" index="7"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.48, 6.75, -33)
+
+[node name="Hook_03" parent="Architecture/Abattoir/Butchery" index="8"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 6.75, -37)
+
+[node name="Crate_12" parent="Architecture/Abattoir/Crates" index="0"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9, 0, -14)
+
+[node name="Crate_13" parent="Architecture/Abattoir/Crates" index="1"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9, 1.7, -14)
+
+[node name="Crate_14" parent="Architecture/Abattoir/Crates" index="2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10.7, 0, -14)
+
+[node name="Crate_15" parent="Architecture/Abattoir/Crates" index="3"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, 0, -25)
+
+[node name="Crate_16" parent="Architecture/Abattoir/Crates" index="4"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, 1.7, -25)
+
+[node name="Crate_17" parent="Architecture/Abattoir/Crates" index="5"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, 0, -26.7)
+
+[node name="Crate_18" parent="Architecture/Abattoir/Crates" index="6"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10, 0, -36)
+
+[node name="Crate_19" parent="Architecture/Abattoir/Crates" index="7"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10, 1.7, -36)
+
+[node name="Crate_20" parent="Architecture/Abattoir/Crates" index="8"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 0, -43)
+
+[node name="Crate_21" parent="Architecture/Abattoir/Crates" index="9"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.3, 0, -43)
+
+[node name="BloodPool_04" parent="Architecture/Abattoir/Stains" index="0"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -16)
+
+[node name="BloodPool_05" parent="Architecture/Abattoir/Stains" index="1"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6, 0, -28)
+
+[node name="BloodPool_06" parent="Architecture/Abattoir/Stains" index="2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 0, -39)
+
+[node name="Cross_02" parent="Architecture/Chapel/Structures" index="0"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 13.52, -86.91)
+
+[node name="Tower_02" parent="Architecture/Chapel/Structures" index="1"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.9, 0, -89.1)
+
+[node name="StoneCross_01" parent="Architecture/Chapel/Structures" index="2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20.8, 0, -52)
+
+[node name="StoneCross_02" parent="Architecture/Chapel/Structures" index="3"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20.8, 0, -60.15)
+
+[node name="StoneCross_03" parent="Architecture/Chapel/Structures" index="4"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20.8, 0, -68.3)
+
+[node name="StoneCross_04" parent="Architecture/Chapel/Structures" index="5"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20.8, 0, -76.45)
+
+[node name="LanternPillar_01" parent="Architecture/Chapel/Structures" index="6"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.7, 0, -56)
+
+[node name="LanternPillar_02" parent="Architecture/Chapel/Structures" index="7"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.7, 0, -69)
+
+[node name="LanternPillar_03" parent="Architecture/Chapel/Structures" index="8"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.7, 0, -81)
+
+[node name="Tombstone_01" parent="Architecture/Chapel/Structures" index="9"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12.8, 0, -58)
+
+[node name="Tombstone_02" parent="Architecture/Chapel/Structures" index="10"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13.8, 0, -64.96)
+
+[node name="Tombstone_03" parent="Architecture/Chapel/Structures" index="11"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.8, 0, -71.92)
+
+[node name="StoneCross_05" parent="Architecture/Chapel/Structures" index="12"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20.8, 0, -52)
+
+[node name="StoneCross_06" parent="Architecture/Chapel/Structures" index="13"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20.8, 0, -60.15)
+
+[node name="StoneCross_07" parent="Architecture/Chapel/Structures" index="14"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20.8, 0, -68.3)
+
+[node name="StoneCross_08" parent="Architecture/Chapel/Structures" index="15"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20.8, 0, -76.45)
+
+[node name="LanternPillar_04" parent="Architecture/Chapel/Structures" index="16"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.7, 0, -56)
+
+[node name="LanternPillar_05" parent="Architecture/Chapel/Structures" index="17"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.7, 0, -69)
+
+[node name="LanternPillar_06" parent="Architecture/Chapel/Structures" index="18"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.7, 0, -81)
+
+[node name="Tombstone_04" parent="Architecture/Chapel/Structures" index="19"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.8, 0, -58)
+
+[node name="Tombstone_05" parent="Architecture/Chapel/Structures" index="20"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13.8, 0, -64.96)
+
+[node name="Tombstone_06" parent="Architecture/Chapel/Structures" index="21"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14.8, 0, -71.92)
+
+[node name="Tomb_01" parent="Architecture/Chapel/Structures" index="22"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 0, -62)
+
+[node name="Tomb_02" parent="Architecture/Chapel/Structures" index="23"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0, -62)
+
+[node name="Weeds_14" parent="Architecture/Chapel/Foliage" index="0"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -19, 0, -52)
+
+[node name="Tree_04" parent="Architecture/Chapel/Foliage" index="1"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16.14, 0, -54)
+
+[node name="Weeds_15" parent="Architecture/Chapel/Foliage" index="2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -19, 0, -60.15)
+
+[node name="Weeds_16" parent="Architecture/Chapel/Foliage" index="3"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -19, 0, -68.3)
+
+[node name="Tree_05" parent="Architecture/Chapel/Foliage" index="4"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16.14, 0, -70.3)
+
+[node name="Weeds_17" parent="Architecture/Chapel/Foliage" index="5"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -19, 0, -76.45)
+
+[node name="Weeds_18" parent="Architecture/Chapel/Foliage" index="6"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12.8, 0, -58)
+
+[node name="Weeds_19" parent="Architecture/Chapel/Foliage" index="7"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13.8, 0, -64.96)
+
+[node name="Weeds_20" parent="Architecture/Chapel/Foliage" index="8"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.8, 0, -71.92)
+
+[node name="Weeds_21" parent="Architecture/Chapel/Foliage" index="9"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 19, 0, -52)
+
+[node name="Tree_06" parent="Architecture/Chapel/Foliage" index="10"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16.14, 0, -54)
+
+[node name="Weeds_22" parent="Architecture/Chapel/Foliage" index="11"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 19, 0, -60.15)
+
+[node name="Weeds_23" parent="Architecture/Chapel/Foliage" index="12"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 19, 0, -68.3)
+
+[node name="Tree_07" parent="Architecture/Chapel/Foliage" index="13"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16.14, 0, -70.3)
+
+[node name="Weeds_24" parent="Architecture/Chapel/Foliage" index="14"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 19, 0, -76.45)
+
+[node name="Weeds_25" parent="Architecture/Chapel/Foliage" index="15"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.8, 0, -58)
+
+[node name="Weeds_26" parent="Architecture/Chapel/Foliage" index="16"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13.8, 0, -64.96)
+
+[node name="Weeds_27" parent="Architecture/Chapel/Foliage" index="17"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14.8, 0, -71.92)
+
+[node name="Weeds_28" parent="Architecture/Chapel/Foliage" index="18"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 0, -60)
+
+[node name="Weeds_29" parent="Architecture/Chapel/Foliage" index="19"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0, -60)
+
+[node name="Pendant_09" parent="Architecture/Chapel/Lights" index="0"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.7, 3.56, -54.565)
+
+[node name="Pendant_10" parent="Architecture/Chapel/Lights" index="1"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.7, 3.56, -67.565)
+
+[node name="Pendant_11" parent="Architecture/Chapel/Lights" index="2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.7, 3.56, -79.565)
+
+[node name="Pendant_12" parent="Architecture/Chapel/Lights" index="3"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.7, 3.56, -54.565)
+
+[node name="Pendant_13" parent="Architecture/Chapel/Lights" index="4"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.7, 3.56, -67.565)
+
+[node name="Pendant_14" parent="Architecture/Chapel/Lights" index="5"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.7, 3.56, -79.565)
+
+[node name="Pendant_15" parent="Architecture/Chapel/Lights" index="6"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 4.6, -85.95)
+
+[node name="Cable_07" parent="Architecture/Chapel/Cables" index="0"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.7, 5.75, -56)
+
+[node name="Cable_08" parent="Architecture/Chapel/Cables" index="1"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.7, 5.75, -69)
+
+[node name="Cable_09" parent="Architecture/Chapel/Cables" index="2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.7, 5.75, -56)
+
+[node name="Cable_10" parent="Architecture/Chapel/Cables" index="3"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.7, 5.75, -69)
+
+[node name="BloodPool_07" parent="Architecture/Chapel/Stains" index="0"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, -56)
+
+[node name="BloodPool_08" parent="Architecture/Chapel/Stains" index="1"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7, 0, -73)
+
+[node name="BloodPool_09" parent="Architecture/Chapel/Stains" index="2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 0, -65)
+
+[node name="Player" parent="." unique_id=190813055 instance=ExtResource("player")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.015, 18)
+
+[node name="Effects" parent="." unique_id=578054574 instance=ExtResource("fx")]
+
+[node name="Sound" parent="." unique_id=1416551955 instance=ExtResource("audio")]
+
+[node name="Supplies" type="Node3D" parent="." unique_id=797695025]
+
+[node name="Farm" type="Node3D" parent="Supplies" unique_id=2088350938]
+
+[node name="Nails_01" parent="Supplies/Farm" unique_id=891770744 instance=ExtResource("nails")]
+transform = Transform3D(0.82015145, 0, -0.5721465, 0, 1, 0, 0.5721465, 0, 0.82015145, -3.1, 0, 14.2)
+
+[node name="Nails_02" parent="Supplies/Farm" unique_id=695645963 instance=ExtResource("nails")]
+transform = Transform3D(0.9134177, 0, -0.40702352, 0, 1, 0, 0.40702352, 0, 0.9134177, 10.7, 2.28, 3.2)
+
+[node name="Nails_03" parent="Supplies/Farm" unique_id=632590439 instance=ExtResource("nails")]
+transform = Transform3D(0.831798, 0, -0.5550784, 0, 1, 0, 0.5550784, 0, 0.831798, -5.3, 0, -4.2)
+
+[node name="FirstAid_10" parent="Supplies/Farm" unique_id=1065840565 instance=ExtResource("med")]
+transform = Transform3D(0.94212455, 0, -0.33526316, 0, 1, 0, 0.33526316, 0, 0.94212455, -11, 2.16, 1)
+
+[node name="Shells_11" parent="Supplies/Farm" unique_id=1053481020 instance=ExtResource("ammo")]
+transform = Transform3D(0.94212455, 0, 0.33526316, 0, 1, 0, -0.33526316, 0, 0.94212455, 11, 2.28, -1)
+
+[node name="Fuel_12" parent="Supplies/Farm" unique_id=1504531287 instance=ExtResource("fuel")]
+transform = Transform3D(0.89192235, 0, 0.45218852, 0, 1, 0, -0.45218852, 0, 0.89192235, -8, 0, 20)
+
+[node name="Shells_13" parent="Supplies/Farm" unique_id=1995640306 instance=ExtResource("ammo")]
+transform = Transform3D(0.96496844, 0, -0.26236597, 0, 1, 0, 0.26236597, 0, 0.96496844, 7, 0, 14)
+
+[node name="FirstAid_14" parent="Supplies/Farm" unique_id=1135800525 instance=ExtResource("med")]
+transform = Transform3D(0.88420606, 0, -0.46709704, 0, 1, 0, 0.46709704, 0, 0.88420606, -10.2, 0, -8)
+
+[node name="Fuel_15" parent="Supplies/Farm" unique_id=64381931 instance=ExtResource("fuel")]
+transform = Transform3D(0.94365394, 0, -0.33093393, 0, 1, 0, 0.33093393, 0, 0.94365394, 6, 1.7, -8)
+
+[node name="Shells_16" parent="Supplies/Farm" unique_id=351082438 instance=ExtResource("ammo")]
+transform = Transform3D(0.9227554, 0, 0.38538605, 0, 1, 0, -0.38538605, 0, 0.9227554, -2.8, 0, -8)
+
+[node name="Barrel_32" parent="Supplies/Farm" unique_id=2056268098 instance=ExtResource("drum")]
+transform = Transform3D(0.871228, 0, -0.49087855, 0, 1, 0, 0.49087855, 0, 0.871228, -4.25, 0, 4.3)
+
+[node name="Barrel_33" parent="Supplies/Farm" unique_id=2109966421 instance=ExtResource("drum")]
+transform = Transform3D(0.8181675, 0, -0.5749799, 0, 1, 0, 0.5749799, 0, 0.8181675, 7, 0, 9)
+
+[node name="Barrel_34" parent="Supplies/Farm" unique_id=338098021 instance=ExtResource("drum")]
+transform = Transform3D(0.8172482, 0, 0.5762858, 0, 1, 0, -0.5762858, 0, 0.8172482, 6, 0, -4)
+
+[node name="Barrel_35" parent="Supplies/Farm" unique_id=1069694687 instance=ExtResource("drum")]
+transform = Transform3D(0.8172482, 0, -0.5762858, 0, 1, 0, 0.5762858, 0, 0.8172482, -8, 0, 10)
+
+[node name="Slaughterhouse" type="Node3D" parent="Supplies" unique_id=987815941]
+
+[node name="Nails_04" parent="Supplies/Slaughterhouse" unique_id=1175885102 instance=ExtResource("nails")]
+transform = Transform3D(0.9587987, 0, 0.28408635, 0, 1, 0, -0.28408635, 0, 0.9587987, 3.3, 0, -15.7)
+
+[node name="Nails_05" parent="Supplies/Slaughterhouse" unique_id=1948793278 instance=ExtResource("nails")]
+transform = Transform3D(0.993629, 0, -0.1127008, 0, 1, 0, 0.1127008, 0, 0.993629, 11.7, 2.48, -29)
+
+[node name="Nails_06" parent="Supplies/Slaughterhouse" unique_id=463679566 instance=ExtResource("nails")]
+transform = Transform3D(0.9522859, 0, -0.30520743, 0, 1, 0, 0.30520743, 0, 0.9522859, -2.7, 0, -38.5)
+
+[node name="FirstAid_17" parent="Supplies/Slaughterhouse" unique_id=1354336685 instance=ExtResource("med")]
+transform = Transform3D(0.9181812, 0, 0.39616075, 0, 1, 0, -0.39616075, 0, 0.9181812, 7, 0, -14)
+
+[node name="Shells_18" parent="Supplies/Slaughterhouse" unique_id=1551625469 instance=ExtResource("ammo")]
+transform = Transform3D(0.9999398, 0, -0.0109749725, 0, 1, 0, 0.0109749725, 0, 0.9999398, -9, 0, -17)
+
+[node name="Fuel_19" parent="Supplies/Slaughterhouse" unique_id=1858669443 instance=ExtResource("fuel")]
+transform = Transform3D(0.8714557, 0, -0.4904742, 0, 1, 0, 0.4904742, 0, 0.8714557, -11, 0, -32)
+
+[node name="FirstAid_20" parent="Supplies/Slaughterhouse" unique_id=112451695 instance=ExtResource("med")]
+transform = Transform3D(0.8172482, 0, 0.5762858, 0, 1, 0, -0.5762858, 0, 0.8172482, 13, 2.48, -25)
+
+[node name="Shells_21" parent="Supplies/Slaughterhouse" unique_id=406920239 instance=ExtResource("ammo")]
+transform = Transform3D(0.8172482, 0, -0.5762858, 0, 1, 0, 0.5762858, 0, 0.8172482, 8, 0, -38)
+
+[node name="FirstAid_22" parent="Supplies/Slaughterhouse" unique_id=1774092199 instance=ExtResource("med")]
+transform = Transform3D(0.8489954, 0, 0.52840024, 0, 1, 0, -0.52840024, 0, 0.8489954, -9, 0, -41)
+
+[node name="Fuel_23" parent="Supplies/Slaughterhouse" unique_id=2012930675 instance=ExtResource("fuel")]
+transform = Transform3D(0.86994755, 0, 0.49314424, 0, 1, 0, -0.49314424, 0, 0.86994755, 0, 0, -43)
+
+[node name="Barrel_36" parent="Supplies/Slaughterhouse" unique_id=481831158 instance=ExtResource("drum")]
+transform = Transform3D(0.9831657, 0, -0.18271627, 0, 1, 0, 0.18271627, 0, 0.9831657, -6, 0, -20)
+
+[node name="Barrel_37" parent="Supplies/Slaughterhouse" unique_id=453576210 instance=ExtResource("drum")]
+transform = Transform3D(0.8172482, 0, -0.5762858, 0, 1, 0, 0.5762858, 0, 0.8172482, 5, 0, -29)
+
+[node name="Barrel_38" parent="Supplies/Slaughterhouse" unique_id=370163219 instance=ExtResource("drum")]
+transform = Transform3D(0.8158362, 0, 0.5782831, 0, 1, 0, -0.5782831, 0, 0.8158362, 4.4, 0, -24.3)
+
+[node name="Barrel_39" parent="Supplies/Slaughterhouse" unique_id=1496052337 instance=ExtResource("drum")]
+transform = Transform3D(0.8292941, 0, -0.55881244, 0, 1, 0, 0.55881244, 0, 0.8292941, 4, 0, -39)
+
+[node name="Barrel_40" parent="Supplies/Slaughterhouse" unique_id=746449735 instance=ExtResource("drum")]
+transform = Transform3D(0.8625935, 0, 0.50589776, 0, 1, 0, -0.50589776, 0, 0.8625935, -11, 0, -34)
+
+[node name="Churchyard" type="Node3D" parent="Supplies" unique_id=722167999]
+
+[node name="Nails_07" parent="Supplies/Churchyard" unique_id=257528810 instance=ExtResource("nails")]
+transform = Transform3D(0.81396663, 0, 0.5809116, 0, 1, 0, -0.5809116, 0, 0.81396663, -1, 0.01, -52)
+
+[node name="Nails_08" parent="Supplies/Churchyard" unique_id=1078562924 instance=ExtResource("nails")]
+transform = Transform3D(0.8261453, 0, -0.56345713, 0, 1, 0, 0.56345713, 0, 0.8261453, 6.3, 0, -71)
+
+[node name="Nails_09" parent="Supplies/Churchyard" unique_id=9605781 instance=ExtResource("nails")]
+transform = Transform3D(0.8324742, 0, 0.55406386, 0, 1, 0, -0.55406386, 0, 0.8324742, -11.4, 0, -77)
+
+[node name="Shells_24" parent="Supplies/Churchyard" unique_id=1091648228 instance=ExtResource("ammo")]
+transform = Transform3D(0.9214524, 0, 0.3884912, 0, 1, 0, -0.3884912, 0, 0.9214524, 4, 0, -49)
+
+[node name="FirstAid_25" parent="Supplies/Churchyard" unique_id=1727174617 instance=ExtResource("med")]
+transform = Transform3D(0.84167635, 0, -0.5399824, 0, 1, 0, 0.5399824, 0, 0.84167635, -5, 0, -49)
+
+[node name="Fuel_26" parent="Supplies/Churchyard" unique_id=2053882420 instance=ExtResource("fuel")]
+transform = Transform3D(0.8139102, 0, -0.5809907, 0, 1, 0, 0.5809907, 0, 0.8139102, 11, 0, -66)
+
+[node name="Shells_27" parent="Supplies/Churchyard" unique_id=1393841964 instance=ExtResource("ammo")]
+transform = Transform3D(0.88548064, 0, 0.46467626, 0, 1, 0, -0.46467626, 0, 0.88548064, -9, 0, -65)
+
+[node name="FirstAid_28" parent="Supplies/Churchyard" unique_id=158237367 instance=ExtResource("med")]
+transform = Transform3D(0.89030296, 0, -0.45536867, 0, 1, 0, 0.45536867, 0, 0.89030296, 17, 0, -77)
+
+[node name="FirstAid_29" parent="Supplies/Churchyard" unique_id=239253804 instance=ExtResource("med")]
+transform = Transform3D(0.83939487, 0, -0.5435221, 0, 1, 0, 0.5435221, 0, 0.83939487, -17, 0, -57)
+
+[node name="Shells_30" parent="Supplies/Churchyard" unique_id=380795933 instance=ExtResource("ammo")]
+transform = Transform3D(0.82511765, 0, -0.56496096, 0, 1, 0, 0.56496096, 0, 0.82511765, 0, 0.01, -83)
+
+[node name="Fuel_31" parent="Supplies/Churchyard" unique_id=1278419635 instance=ExtResource("fuel")]
+transform = Transform3D(0.9892544, 0, -0.14620413, 0, 1, 0, 0.14620413, 0, 0.9892544, -11, 0, -83)
+
+[node name="Barrel_41" parent="Supplies/Churchyard" unique_id=1520292637 instance=ExtResource("drum")]
+transform = Transform3D(0.9970665, 0, -0.0765404, 0, 1, 0, 0.0765404, 0, 0.9970665, 4, 0, -59)
+
+[node name="Barrel_42" parent="Supplies/Churchyard" unique_id=1687772425 instance=ExtResource("drum")]
+transform = Transform3D(0.98846173, 0, 0.15147096, 0, 1, 0, -0.15147096, 0, 0.98846173, -11, 0, -61)
+
+[node name="Barrel_43" parent="Supplies/Churchyard" unique_id=1583955772 instance=ExtResource("drum")]
+transform = Transform3D(0.8951761, 0, -0.4457126, 0, 1, 0, 0.4457126, 0, 0.8951761, 11, 0, -73)
+
+[node name="Barrel_44" parent="Supplies/Churchyard" unique_id=1787705951 instance=ExtResource("drum")]
+transform = Transform3D(0.8320878, 0, 0.55464387, 0, 1, 0, -0.55464387, 0, 0.8320878, -6, 0, -75)
+
+[node name="Barrel_45" parent="Supplies/Churchyard" unique_id=1483891401 instance=ExtResource("drum")]
+transform = Transform3D(0.9281504, 0, -0.3722053, 0, 1, 0, 0.3722053, 0, 0.9281504, -10.6, 0, -71.21)
+
+[node name="Encounters" type="Node3D" parent="." unique_id=2077061583]
+
+[node name="Farm" type="Node3D" parent="Encounters" unique_id=2073349956]
+
+[node name="Wave1" type="Node3D" parent="Encounters/Farm" unique_id=1571907455]
+
+[node name="Hare_01" parent="Encounters/Farm/Wave1" unique_id=162570964 instance=ExtResource("hare")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.45, 0, 10.65)
+
+[node name="Butcher_02" parent="Encounters/Farm/Wave1" unique_id=1351325586 instance=ExtResource("butcher")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 0, 1)
+
+[node name="Watcher_03" parent="Encounters/Farm/Wave1" unique_id=528482603 instance=ExtResource("watcher")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.22, 0, 5.1)
+
+[node name="Hare_04" parent="Encounters/Farm/Wave1" unique_id=1598122798 instance=ExtResource("hare")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6, 0, -3)
+
+[node name="Butcher_05" parent="Encounters/Farm/Wave1" unique_id=432606642 instance=ExtResource("butcher")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 2.28, -2)
+
+[node name="Wave2" type="Node3D" parent="Encounters/Farm" unique_id=1010845020]
+
+[node name="Watcher_06" parent="Encounters/Farm/Wave2" unique_id=1907658013 instance=ExtResource("watcher")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8, 0, 14)
+wave = 2
+
+[node name="Boar_07" parent="Encounters/Farm/Wave2" unique_id=218712568 instance=ExtResource("boar")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -7)
+wave = 2
+
+[node name="Hare_08" parent="Encounters/Farm/Wave2" unique_id=287264716 instance=ExtResource("hare")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, 0, 15)
+wave = 2
+
+[node name="Butcher_09" parent="Encounters/Farm/Wave2" unique_id=190896195 instance=ExtResource("butcher")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 0, -5)
+wave = 2
+
+[node name="Watcher_10" parent="Encounters/Farm/Wave2" unique_id=172917295 instance=ExtResource("watcher")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 0, -7)
+wave = 2
+
+[node name="Slaughterhouse" type="Node3D" parent="Encounters" unique_id=195179165]
+
+[node name="Wave1" type="Node3D" parent="Encounters/Slaughterhouse" unique_id=2144673311]
+
+[node name="Butcher_11" parent="Encounters/Slaughterhouse/Wave1" unique_id=107393154 instance=ExtResource("butcher")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3, 0, -23)
+zone = 1
+
+[node name="Hare_12" parent="Encounters/Slaughterhouse/Wave1" unique_id=261488281 instance=ExtResource("hare")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -24)
+zone = 1
+
+[node name="Watcher_13" parent="Encounters/Slaughterhouse/Wave1" unique_id=1651912482 instance=ExtResource("watcher")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 2.48, -27)
+zone = 1
+
+[node name="Boar_14" parent="Encounters/Slaughterhouse/Wave1" unique_id=1478318469 instance=ExtResource("boar")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8, 0, -33)
+zone = 1
+
+[node name="Butcher_15" parent="Encounters/Slaughterhouse/Wave1" unique_id=1179535491 instance=ExtResource("butcher")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -32)
+zone = 1
+
+[node name="Wraith_16" parent="Encounters/Slaughterhouse/Wave1" unique_id=1476462697 instance=ExtResource("wraith")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10, 0, -19)
+zone = 1
+
+[node name="Wave2" type="Node3D" parent="Encounters/Slaughterhouse" unique_id=764430615]
+
+[node name="Hare_17" parent="Encounters/Slaughterhouse/Wave2" unique_id=1848690733 instance=ExtResource("hare")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9, 0, -41)
+wave = 2
+zone = 1
+
+[node name="Boar_18" parent="Encounters/Slaughterhouse/Wave2" unique_id=560916516 instance=ExtResource("boar")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -40)
+wave = 2
+zone = 1
+
+[node name="Butcher_19" parent="Encounters/Slaughterhouse/Wave2" unique_id=746135437 instance=ExtResource("butcher")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.6, 0, -37)
+wave = 2
+zone = 1
+
+[node name="Wraith_20" parent="Encounters/Slaughterhouse/Wave2" unique_id=2145522831 instance=ExtResource("wraith")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3, 0, -17)
+wave = 2
+zone = 1
+
+[node name="Watcher_21" parent="Encounters/Slaughterhouse/Wave2" unique_id=1279105589 instance=ExtResource("watcher")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 0, -22)
+wave = 2
+zone = 1
+
+[node name="Butcher_22" parent="Encounters/Slaughterhouse/Wave2" unique_id=23705702 instance=ExtResource("butcher")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -42)
+wave = 2
+zone = 1
+
+[node name="Butcher_23" parent="Encounters/Slaughterhouse/Wave2" unique_id=976121002 instance=ExtResource("butcher")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 0, -27)
+wave = 2
+zone = 1
+
+[node name="Churchyard" type="Node3D" parent="Encounters" unique_id=423831652]
+
+[node name="Wave1" type="Node3D" parent="Encounters/Churchyard" unique_id=1954926236]
+
+[node name="Hare_24" parent="Encounters/Churchyard/Wave1" unique_id=142172453 instance=ExtResource("hare")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2, 0.01, -59)
+zone = 2
+
+[node name="Boar_25" parent="Encounters/Churchyard/Wave1" unique_id=201967681 instance=ExtResource("boar")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 0, -66)
+zone = 2
+
+[node name="Watcher_26" parent="Encounters/Churchyard/Wave1" unique_id=1556054798 instance=ExtResource("watcher")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 0, -58)
+zone = 2
+
+[node name="Wraith_27" parent="Encounters/Churchyard/Wave1" unique_id=1204875753 instance=ExtResource("wraith")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9, 0, -60)
+zone = 2
+
+[node name="Butcher_28" parent="Encounters/Churchyard/Wave1" unique_id=1678330442 instance=ExtResource("butcher")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14, 1.76, -65)
+zone = 2
+
+[node name="Butcher_29" parent="Encounters/Churchyard/Wave1" unique_id=1745597691 instance=ExtResource("butcher")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14, 0, -67)
+zone = 2
+
+[node name="Boar_30" parent="Encounters/Churchyard/Wave1" unique_id=327743362 instance=ExtResource("boar")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 0, -74)
+zone = 2
+
+[node name="Wave2" type="Node3D" parent="Encounters/Churchyard" unique_id=2110841920]
+
+[node name="Bishop_31" parent="Encounters/Churchyard/Wave2" unique_id=1797297602 instance=ExtResource("bishop")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.01, -73)
+wave = 2
+zone = 2
+
+[node name="Butcher_32" parent="Encounters/Churchyard/Wave2" unique_id=1955400825 instance=ExtResource("butcher")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12, 0, -67)
+wave = 2
+zone = 2
+
+[node name="Hare_33" parent="Encounters/Churchyard/Wave2" unique_id=1033179898 instance=ExtResource("hare")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 0, -67)
+wave = 2
+zone = 2
+
+[node name="Watcher_34" parent="Encounters/Churchyard/Wave2" unique_id=485314690 instance=ExtResource("watcher")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, 0, -80)
+wave = 2
+zone = 2
+
+[node name="Wraith_35" parent="Encounters/Churchyard/Wave2" unique_id=1462238291 instance=ExtResource("wraith")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7, 0, -80)
+wave = 2
+zone = 2
+
+[editable path="Architecture"]

@@ -1,0 +1,32 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://world/meshes/Ramp_01.res" id="surface"]
+[ext_resource type="Material" path="res://world/materials/wood.tres" id="mat_0"]
+[ext_resource type="Material" path="res://world/materials/beam.tres" id="mat_1"]
+
+[sub_resource type="ConvexPolygonShape3D" id="shape_0"]
+margin = 0.001
+points = PackedVector3Array(-2.05, 0, 3.7, -2.05, 0, -3.7, -2.05, 2.28, -3.7, 2.05, 0, 3.7, 2.05, 0, -3.7, 2.05, 2.28, -3.7)
+
+[node name="Ramp" type="Node3D"]
+
+[node name="Geometry" type="MeshInstance3D" parent="."]
+mesh = ExtResource("surface")
+cast_shadow = 0
+surface_material_override/0 = ExtResource("mat_0")
+surface_material_override/1 = ExtResource("mat_1")
+
+[node name="Collision" type="StaticBody3D" parent="."]
+collision_layer = 1
+collision_mask = 1
+metadata/kind = "wood"
+
+[node name="wood_0" type="CollisionShape3D" parent="Collision"]
+position = Vector3(0, 0, 0)
+shape = SubResource("shape_0")
+metadata/kind = "wood"
+metadata/ramp = true
+metadata/w = 2.05
+metadata/h = 2.28
+metadata/d = 3.7
+metadata/dir = -1

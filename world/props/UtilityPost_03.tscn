@@ -1,0 +1,24 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://world/meshes/UtilityPost_03.res" id="surface"]
+[ext_resource type="Material" path="res://world/materials/beam.tres" id="mat_0"]
+
+[sub_resource type="BoxShape3D" id="shape_0"]
+size = Vector3(0.34, 6.9, 0.36)
+
+[node name="UtilityPost" type="Node3D"]
+
+[node name="Geometry" type="MeshInstance3D" parent="."]
+mesh = ExtResource("surface")
+cast_shadow = 0
+surface_material_override/0 = ExtResource("mat_0")
+
+[node name="Collision" type="StaticBody3D" parent="."]
+collision_layer = 1
+collision_mask = 1
+metadata/kind = "beam"
+
+[node name="beam_0" type="CollisionShape3D" parent="Collision"]
+position = Vector3(0, 3.45, 0)
+shape = SubResource("shape_0")
+metadata/kind = "beam"

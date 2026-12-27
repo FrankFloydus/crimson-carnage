@@ -1,0 +1,122 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://world/meshes/Farm_01.res" id="surface"]
+[ext_resource type="Material" path="res://world/materials/dirt.tres" id="mat_0"]
+[ext_resource type="Material" path="res://world/materials/wood.tres" id="mat_1"]
+[ext_resource type="Material" path="res://world/materials/stone.tres" id="mat_2"]
+[ext_resource type="Material" path="res://world/materials/beam.tres" id="mat_3"]
+[ext_resource type="Material" path="res://world/materials/roof.tres" id="mat_4"]
+[ext_resource type="Material" path="res://world/materials/window.tres" id="mat_5"]
+[ext_resource type="Material" path="res://world/materials/sigil.tres" id="mat_6"]
+[ext_resource type="Material" path="res://world/materials/cold.tres" id="mat_7"]
+[ext_resource type="Material" path="res://world/materials/gate.tres" id="mat_8"]
+[ext_resource type="Material" path="res://world/materials/wire.tres" id="mat_9"]
+
+[sub_resource type="BoxShape3D" id="shape_0"]
+size = Vector3(38, 0.5, 35)
+
+[sub_resource type="BoxShape3D" id="shape_1"]
+size = Vector3(38, 2.9, 2)
+
+[sub_resource type="BoxShape3D" id="shape_2"]
+size = Vector3(2, 2, 36)
+
+[sub_resource type="BoxShape3D" id="shape_3"]
+size = Vector3(2, 3.6, 36)
+
+[sub_resource type="BoxShape3D" id="shape_4"]
+size = Vector3(5, 7.7, 17.8)
+
+[sub_resource type="BoxShape3D" id="shape_5"]
+size = Vector3(0.28, 3.63, 0.32)
+
+[sub_resource type="BoxShape3D" id="shape_6"]
+size = Vector3(0.28, 3.63, 0.32)
+
+[sub_resource type="BoxShape3D" id="shape_7"]
+size = Vector3(4.6, 5.56, 13.1)
+
+[sub_resource type="BoxShape3D" id="shape_8"]
+size = Vector3(0.26, 3.31, 0.27)
+
+[sub_resource type="BoxShape3D" id="shape_9"]
+size = Vector3(0.26, 3.31, 0.27)
+
+[sub_resource type="BoxShape3D" id="shape_10"]
+size = Vector3(3, 0.96, 0.19)
+
+[node name="Farm" type="Node3D"]
+
+[node name="Geometry" type="MeshInstance3D" parent="."]
+mesh = ExtResource("surface")
+cast_shadow = 0
+surface_material_override/0 = ExtResource("mat_0")
+surface_material_override/1 = ExtResource("mat_1")
+surface_material_override/2 = ExtResource("mat_2")
+surface_material_override/3 = ExtResource("mat_3")
+surface_material_override/4 = ExtResource("mat_4")
+surface_material_override/5 = ExtResource("mat_5")
+surface_material_override/6 = ExtResource("mat_6")
+surface_material_override/7 = ExtResource("mat_7")
+surface_material_override/8 = ExtResource("mat_8")
+surface_material_override/9 = ExtResource("mat_9")
+
+[node name="Collision" type="StaticBody3D" parent="."]
+collision_layer = 1
+collision_mask = 1
+
+[node name="dirt_0" type="CollisionShape3D" parent="Collision"]
+position = Vector3(0, -0.25, 0.5)
+shape = SubResource("shape_0")
+metadata/kind = "dirt"
+metadata/floor = true
+
+[node name="wood_1" type="CollisionShape3D" parent="Collision"]
+position = Vector3(0, 1.45, 18)
+shape = SubResource("shape_1")
+metadata/kind = "wood"
+
+[node name="stone_2" type="CollisionShape3D" parent="Collision"]
+position = Vector3(-19, 1, 0)
+shape = SubResource("shape_2")
+metadata/kind = "stone"
+
+[node name="wood_3" type="CollisionShape3D" parent="Collision"]
+position = Vector3(19, 1.8, 0)
+shape = SubResource("shape_3")
+metadata/kind = "wood"
+
+[node name="wood_4" type="CollisionShape3D" parent="Collision"]
+position = Vector3(16, 3.85, -6.6)
+shape = SubResource("shape_4")
+metadata/kind = "wood"
+
+[node name="beam_5" type="CollisionShape3D" parent="Collision"]
+position = Vector3(9.46, 4.01, -12.25)
+shape = SubResource("shape_5")
+metadata/kind = "beam"
+
+[node name="beam_6" type="CollisionShape3D" parent="Collision"]
+position = Vector3(9.46, 4.01, -1.8)
+shape = SubResource("shape_6")
+metadata/kind = "beam"
+
+[node name="wood_7" type="CollisionShape3D" parent="Collision"]
+position = Vector3(-15.76, 2.78, -4.86)
+shape = SubResource("shape_7")
+metadata/kind = "wood"
+
+[node name="beam_8" type="CollisionShape3D" parent="Collision"]
+position = Vector3(-9.13, 3.68, -3.6)
+shape = SubResource("shape_8")
+metadata/kind = "beam"
+
+[node name="beam_9" type="CollisionShape3D" parent="Collision"]
+position = Vector3(-9.13, 3.68, -11.1)
+shape = SubResource("shape_9")
+metadata/kind = "beam"
+
+[node name="beam_10" type="CollisionShape3D" parent="Collision"]
+position = Vector3(-7.93, 0.54, 0.55)
+shape = SubResource("shape_10")
+metadata/kind = "beam"

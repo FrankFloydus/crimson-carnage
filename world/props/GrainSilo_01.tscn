@@ -1,0 +1,13 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://world/meshes/GrainSilo_01.res" id="surface"]
+[ext_resource type="Material" path="res://world/materials/roof.tres" id="mat_0"]
+[ext_resource type="Material" path="res://world/materials/metal.tres" id="mat_1"]
+
+[node name="GrainSilo" type="Node3D"]
+
+[node name="Geometry" type="MeshInstance3D" parent="."]
+mesh = ExtResource("surface")
+cast_shadow = 0
+surface_material_override/0 = ExtResource("mat_0")
+surface_material_override/1 = ExtResource("mat_1")

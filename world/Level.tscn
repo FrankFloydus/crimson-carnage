@@ -1,0 +1,700 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://world/Level.gd" id="behavior"]
+[ext_resource type="PackedScene" path="res://world/architecture/Farm_01.tscn" id="Farm_01"]
+[ext_resource type="PackedScene" path="res://world/architecture/Abattoir_01.tscn" id="Abattoir_01"]
+[ext_resource type="PackedScene" path="res://world/architecture/Chapel_01.tscn" id="Chapel_01"]
+[ext_resource type="PackedScene" path="res://world/architecture/Forest_01.tscn" id="Forest_01"]
+[ext_resource type="PackedScene" path="res://world/props/GateFrame_01.tscn" id="GateFrame_01"]
+[ext_resource type="PackedScene" path="res://world/props/Pendant_01.tscn" id="Pendant_01"]
+[ext_resource type="PackedScene" path="res://world/props/Gate_01.tscn" id="Gate_01"]
+[ext_resource type="PackedScene" path="res://world/props/Cross_01.tscn" id="Cross_01"]
+[ext_resource type="PackedScene" path="res://world/props/Tower_01.tscn" id="Tower_01"]
+[ext_resource type="PackedScene" path="res://world/props/GrainSilo_01.tscn" id="GrainSilo_01"]
+[ext_resource type="PackedScene" path="res://world/props/GrainSilo_02.tscn" id="GrainSilo_02"]
+[ext_resource type="PackedScene" path="res://world/props/Rotor_01.tscn" id="Rotor_01"]
+[ext_resource type="PackedScene" path="res://world/props/LoadingDeck_01.tscn" id="LoadingDeck_01"]
+[ext_resource type="PackedScene" path="res://world/props/Ramp_01.tscn" id="Ramp_01"]
+[ext_resource type="PackedScene" path="res://world/props/Pendant_02.tscn" id="Pendant_02"]
+[ext_resource type="PackedScene" path="res://world/props/LoadingDeck_02.tscn" id="LoadingDeck_02"]
+[ext_resource type="PackedScene" path="res://world/props/Ramp_02.tscn" id="Ramp_02"]
+[ext_resource type="PackedScene" path="res://world/props/UtilityPost_01.tscn" id="UtilityPost_01"]
+[ext_resource type="PackedScene" path="res://world/props/UtilityPost_02.tscn" id="UtilityPost_02"]
+[ext_resource type="PackedScene" path="res://world/props/UtilityPost_03.tscn" id="UtilityPost_03"]
+[ext_resource type="PackedScene" path="res://world/props/UtilityPost_04.tscn" id="UtilityPost_04"]
+[ext_resource type="PackedScene" path="res://world/props/Cable_01.tscn" id="Cable_01"]
+[ext_resource type="PackedScene" path="res://world/props/Cable_02.tscn" id="Cable_02"]
+[ext_resource type="PackedScene" path="res://world/props/Cable_03.tscn" id="Cable_03"]
+[ext_resource type="PackedScene" path="res://world/props/Cable_04.tscn" id="Cable_04"]
+[ext_resource type="PackedScene" path="res://world/props/Cable_05.tscn" id="Cable_05"]
+[ext_resource type="PackedScene" path="res://world/props/Cable_06.tscn" id="Cable_06"]
+[ext_resource type="PackedScene" path="res://world/props/Pendant_03.tscn" id="Pendant_03"]
+[ext_resource type="PackedScene" path="res://world/props/Tree_01.tscn" id="Tree_01"]
+[ext_resource type="PackedScene" path="res://world/props/Tree_02.tscn" id="Tree_02"]
+[ext_resource type="PackedScene" path="res://world/props/Tree_03.tscn" id="Tree_03"]
+[ext_resource type="PackedScene" path="res://world/props/Crate_01.tscn" id="Crate_01"]
+[ext_resource type="PackedScene" path="res://world/props/Crate_02.tscn" id="Crate_02"]
+[ext_resource type="PackedScene" path="res://world/props/Crate_03.tscn" id="Crate_03"]
+[ext_resource type="PackedScene" path="res://world/props/Crate_04.tscn" id="Crate_04"]
+[ext_resource type="PackedScene" path="res://world/props/Crate_05.tscn" id="Crate_05"]
+[ext_resource type="PackedScene" path="res://world/props/Crate_06.tscn" id="Crate_06"]
+[ext_resource type="PackedScene" path="res://world/props/Crate_07.tscn" id="Crate_07"]
+[ext_resource type="PackedScene" path="res://world/props/Crate_08.tscn" id="Crate_08"]
+[ext_resource type="PackedScene" path="res://world/props/Crate_09.tscn" id="Crate_09"]
+[ext_resource type="PackedScene" path="res://world/props/Crate_10.tscn" id="Crate_10"]
+[ext_resource type="PackedScene" path="res://world/props/Crate_11.tscn" id="Crate_11"]
+[ext_resource type="PackedScene" path="res://world/props/Weeds_01.tscn" id="Weeds_01"]
+[ext_resource type="PackedScene" path="res://world/props/Weeds_02.tscn" id="Weeds_02"]
+[ext_resource type="PackedScene" path="res://world/props/Weeds_03.tscn" id="Weeds_03"]
+[ext_resource type="PackedScene" path="res://world/props/Weeds_04.tscn" id="Weeds_04"]
+[ext_resource type="PackedScene" path="res://world/props/Weeds_05.tscn" id="Weeds_05"]
+[ext_resource type="PackedScene" path="res://world/props/Weeds_06.tscn" id="Weeds_06"]
+[ext_resource type="PackedScene" path="res://world/props/Weeds_07.tscn" id="Weeds_07"]
+[ext_resource type="PackedScene" path="res://world/props/Weeds_08.tscn" id="Weeds_08"]
+[ext_resource type="PackedScene" path="res://world/props/Weeds_09.tscn" id="Weeds_09"]
+[ext_resource type="PackedScene" path="res://world/props/Weeds_10.tscn" id="Weeds_10"]
+[ext_resource type="PackedScene" path="res://world/props/Weeds_11.tscn" id="Weeds_11"]
+[ext_resource type="PackedScene" path="res://world/props/Weeds_12.tscn" id="Weeds_12"]
+[ext_resource type="PackedScene" path="res://world/props/Weeds_13.tscn" id="Weeds_13"]
+[ext_resource type="PackedScene" path="res://world/props/GateFrame_02.tscn" id="GateFrame_02"]
+[ext_resource type="PackedScene" path="res://world/props/Pendant_04.tscn" id="Pendant_04"]
+[ext_resource type="PackedScene" path="res://world/props/Gate_02.tscn" id="Gate_02"]
+[ext_resource type="PackedScene" path="res://world/props/Window_01.tscn" id="Window_01"]
+[ext_resource type="PackedScene" path="res://world/props/Window_02.tscn" id="Window_02"]
+[ext_resource type="PackedScene" path="res://world/props/Window_03.tscn" id="Window_03"]
+[ext_resource type="PackedScene" path="res://world/props/Window_04.tscn" id="Window_04"]
+[ext_resource type="PackedScene" path="res://world/props/LightWell_01.tscn" id="LightWell_01"]
+[ext_resource type="PackedScene" path="res://world/props/LightWell_02.tscn" id="LightWell_02"]
+[ext_resource type="PackedScene" path="res://world/props/LightWell_03.tscn" id="LightWell_03"]
+[ext_resource type="PackedScene" path="res://world/props/LightWell_04.tscn" id="LightWell_04"]
+[ext_resource type="PackedScene" path="res://world/props/LoadingDeck_03.tscn" id="LoadingDeck_03"]
+[ext_resource type="PackedScene" path="res://world/props/Ramp_03.tscn" id="Ramp_03"]
+[ext_resource type="PackedScene" path="res://world/props/Ramp_04.tscn" id="Ramp_04"]
+[ext_resource type="PackedScene" path="res://world/props/ColdRoom_01.tscn" id="ColdRoom_01"]
+[ext_resource type="PackedScene" path="res://world/props/Pendant_05.tscn" id="Pendant_05"]
+[ext_resource type="PackedScene" path="res://world/props/CuttingTable_01.tscn" id="CuttingTable_01"]
+[ext_resource type="PackedScene" path="res://world/props/Carcass_01.tscn" id="Carcass_01"]
+[ext_resource type="PackedScene" path="res://world/props/Carcass_02.tscn" id="Carcass_02"]
+[ext_resource type="PackedScene" path="res://world/props/CuttingTable_02.tscn" id="CuttingTable_02"]
+[ext_resource type="PackedScene" path="res://world/props/Carcass_03.tscn" id="Carcass_03"]
+[ext_resource type="PackedScene" path="res://world/props/Carcass_04.tscn" id="Carcass_04"]
+[ext_resource type="PackedScene" path="res://world/props/Column_01.tscn" id="Column_01"]
+[ext_resource type="PackedScene" path="res://world/props/Column_02.tscn" id="Column_02"]
+[ext_resource type="PackedScene" path="res://world/props/Column_03.tscn" id="Column_03"]
+[ext_resource type="PackedScene" path="res://world/props/Column_04.tscn" id="Column_04"]
+[ext_resource type="PackedScene" path="res://world/props/Column_05.tscn" id="Column_05"]
+[ext_resource type="PackedScene" path="res://world/props/Column_06.tscn" id="Column_06"]
+[ext_resource type="PackedScene" path="res://world/props/Hook_01.tscn" id="Hook_01"]
+[ext_resource type="PackedScene" path="res://world/props/Hook_02.tscn" id="Hook_02"]
+[ext_resource type="PackedScene" path="res://world/props/Hook_03.tscn" id="Hook_03"]
+[ext_resource type="PackedScene" path="res://world/props/Pendant_06.tscn" id="Pendant_06"]
+[ext_resource type="PackedScene" path="res://world/props/Pendant_07.tscn" id="Pendant_07"]
+[ext_resource type="PackedScene" path="res://world/props/Pendant_08.tscn" id="Pendant_08"]
+[ext_resource type="PackedScene" path="res://world/props/Crate_12.tscn" id="Crate_12"]
+[ext_resource type="PackedScene" path="res://world/props/Crate_13.tscn" id="Crate_13"]
+[ext_resource type="PackedScene" path="res://world/props/Crate_14.tscn" id="Crate_14"]
+[ext_resource type="PackedScene" path="res://world/props/Crate_15.tscn" id="Crate_15"]
+[ext_resource type="PackedScene" path="res://world/props/Crate_16.tscn" id="Crate_16"]
+[ext_resource type="PackedScene" path="res://world/props/Crate_17.tscn" id="Crate_17"]
+[ext_resource type="PackedScene" path="res://world/props/Crate_18.tscn" id="Crate_18"]
+[ext_resource type="PackedScene" path="res://world/props/Crate_19.tscn" id="Crate_19"]
+[ext_resource type="PackedScene" path="res://world/props/Crate_20.tscn" id="Crate_20"]
+[ext_resource type="PackedScene" path="res://world/props/Crate_21.tscn" id="Crate_21"]
+[ext_resource type="PackedScene" path="res://world/props/Cross_02.tscn" id="Cross_02"]
+[ext_resource type="PackedScene" path="res://world/props/Tower_02.tscn" id="Tower_02"]
+[ext_resource type="PackedScene" path="res://world/props/StoneCross_01.tscn" id="StoneCross_01"]
+[ext_resource type="PackedScene" path="res://world/props/Weeds_14.tscn" id="Weeds_14"]
+[ext_resource type="PackedScene" path="res://world/props/Tree_04.tscn" id="Tree_04"]
+[ext_resource type="PackedScene" path="res://world/props/StoneCross_02.tscn" id="StoneCross_02"]
+[ext_resource type="PackedScene" path="res://world/props/Weeds_15.tscn" id="Weeds_15"]
+[ext_resource type="PackedScene" path="res://world/props/StoneCross_03.tscn" id="StoneCross_03"]
+[ext_resource type="PackedScene" path="res://world/props/Weeds_16.tscn" id="Weeds_16"]
+[ext_resource type="PackedScene" path="res://world/props/Tree_05.tscn" id="Tree_05"]
+[ext_resource type="PackedScene" path="res://world/props/StoneCross_04.tscn" id="StoneCross_04"]
+[ext_resource type="PackedScene" path="res://world/props/Weeds_17.tscn" id="Weeds_17"]
+[ext_resource type="PackedScene" path="res://world/props/LanternPillar_01.tscn" id="LanternPillar_01"]
+[ext_resource type="PackedScene" path="res://world/props/Pendant_09.tscn" id="Pendant_09"]
+[ext_resource type="PackedScene" path="res://world/props/Cable_07.tscn" id="Cable_07"]
+[ext_resource type="PackedScene" path="res://world/props/LanternPillar_02.tscn" id="LanternPillar_02"]
+[ext_resource type="PackedScene" path="res://world/props/Pendant_10.tscn" id="Pendant_10"]
+[ext_resource type="PackedScene" path="res://world/props/Cable_08.tscn" id="Cable_08"]
+[ext_resource type="PackedScene" path="res://world/props/LanternPillar_03.tscn" id="LanternPillar_03"]
+[ext_resource type="PackedScene" path="res://world/props/Pendant_11.tscn" id="Pendant_11"]
+[ext_resource type="PackedScene" path="res://world/props/Tombstone_01.tscn" id="Tombstone_01"]
+[ext_resource type="PackedScene" path="res://world/props/Weeds_18.tscn" id="Weeds_18"]
+[ext_resource type="PackedScene" path="res://world/props/Tombstone_02.tscn" id="Tombstone_02"]
+[ext_resource type="PackedScene" path="res://world/props/Weeds_19.tscn" id="Weeds_19"]
+[ext_resource type="PackedScene" path="res://world/props/Tombstone_03.tscn" id="Tombstone_03"]
+[ext_resource type="PackedScene" path="res://world/props/Weeds_20.tscn" id="Weeds_20"]
+[ext_resource type="PackedScene" path="res://world/props/StoneCross_05.tscn" id="StoneCross_05"]
+[ext_resource type="PackedScene" path="res://world/props/Weeds_21.tscn" id="Weeds_21"]
+[ext_resource type="PackedScene" path="res://world/props/Tree_06.tscn" id="Tree_06"]
+[ext_resource type="PackedScene" path="res://world/props/StoneCross_06.tscn" id="StoneCross_06"]
+[ext_resource type="PackedScene" path="res://world/props/Weeds_22.tscn" id="Weeds_22"]
+[ext_resource type="PackedScene" path="res://world/props/StoneCross_07.tscn" id="StoneCross_07"]
+[ext_resource type="PackedScene" path="res://world/props/Weeds_23.tscn" id="Weeds_23"]
+[ext_resource type="PackedScene" path="res://world/props/Tree_07.tscn" id="Tree_07"]
+[ext_resource type="PackedScene" path="res://world/props/StoneCross_08.tscn" id="StoneCross_08"]
+[ext_resource type="PackedScene" path="res://world/props/Weeds_24.tscn" id="Weeds_24"]
+[ext_resource type="PackedScene" path="res://world/props/LanternPillar_04.tscn" id="LanternPillar_04"]
+[ext_resource type="PackedScene" path="res://world/props/Pendant_12.tscn" id="Pendant_12"]
+[ext_resource type="PackedScene" path="res://world/props/Cable_09.tscn" id="Cable_09"]
+[ext_resource type="PackedScene" path="res://world/props/LanternPillar_05.tscn" id="LanternPillar_05"]
+[ext_resource type="PackedScene" path="res://world/props/Pendant_13.tscn" id="Pendant_13"]
+[ext_resource type="PackedScene" path="res://world/props/Cable_10.tscn" id="Cable_10"]
+[ext_resource type="PackedScene" path="res://world/props/LanternPillar_06.tscn" id="LanternPillar_06"]
+[ext_resource type="PackedScene" path="res://world/props/Pendant_14.tscn" id="Pendant_14"]
+[ext_resource type="PackedScene" path="res://world/props/Tombstone_04.tscn" id="Tombstone_04"]
+[ext_resource type="PackedScene" path="res://world/props/Weeds_25.tscn" id="Weeds_25"]
+[ext_resource type="PackedScene" path="res://world/props/Tombstone_05.tscn" id="Tombstone_05"]
+[ext_resource type="PackedScene" path="res://world/props/Weeds_26.tscn" id="Weeds_26"]
+[ext_resource type="PackedScene" path="res://world/props/Tombstone_06.tscn" id="Tombstone_06"]
+[ext_resource type="PackedScene" path="res://world/props/Weeds_27.tscn" id="Weeds_27"]
+[ext_resource type="PackedScene" path="res://world/props/Tomb_01.tscn" id="Tomb_01"]
+[ext_resource type="PackedScene" path="res://world/props/Weeds_28.tscn" id="Weeds_28"]
+[ext_resource type="PackedScene" path="res://world/props/Tomb_02.tscn" id="Tomb_02"]
+[ext_resource type="PackedScene" path="res://world/props/Weeds_29.tscn" id="Weeds_29"]
+[ext_resource type="PackedScene" path="res://world/props/Pendant_15.tscn" id="Pendant_15"]
+[ext_resource type="PackedScene" path="res://world/props/BloodPool_01.tscn" id="BloodPool_01"]
+[ext_resource type="PackedScene" path="res://world/props/BloodPool_02.tscn" id="BloodPool_02"]
+[ext_resource type="PackedScene" path="res://world/props/BloodPool_03.tscn" id="BloodPool_03"]
+[ext_resource type="PackedScene" path="res://world/props/BloodPool_04.tscn" id="BloodPool_04"]
+[ext_resource type="PackedScene" path="res://world/props/BloodPool_05.tscn" id="BloodPool_05"]
+[ext_resource type="PackedScene" path="res://world/props/BloodPool_06.tscn" id="BloodPool_06"]
+[ext_resource type="PackedScene" path="res://world/props/BloodPool_07.tscn" id="BloodPool_07"]
+[ext_resource type="PackedScene" path="res://world/props/BloodPool_08.tscn" id="BloodPool_08"]
+[ext_resource type="PackedScene" path="res://world/props/BloodPool_09.tscn" id="BloodPool_09"]
+
+[node name="Level" type="Node3D"]
+script = ExtResource("behavior")
+
+[node name="Architecture" type="Node3D" parent="."]
+
+[node name="Farm_01" parent="Architecture" instance=ExtResource("Farm_01")]
+position = Vector3(0, 0, 6)
+
+[node name="Abattoir_01" parent="Architecture" instance=ExtResource("Abattoir_01")]
+position = Vector3(0, 0, -28)
+
+[node name="Chapel_01" parent="Architecture" instance=ExtResource("Chapel_01")]
+position = Vector3(0, 0, -66)
+
+[node name="Forest_01" parent="Architecture" instance=ExtResource("Forest_01")]
+position = Vector3(0, 0, -31)
+
+[node name="Doors" type="Node3D" parent="."]
+
+[node name="GateFrame_01" parent="Doors" instance=ExtResource("GateFrame_01")]
+position = Vector3(4, 0, -11)
+
+[node name="Farm" type="Node3D" parent="."]
+
+[node name="Lights" type="Node3D" parent="Farm"]
+
+[node name="Pendant_01" parent="Farm/Lights" instance=ExtResource("Pendant_01")]
+position = Vector3(4, 4.37, -8.82)
+
+[node name="Gate_01" parent="Doors" instance=ExtResource("Gate_01")]
+position = Vector3(4, 0, -11)
+
+[node name="Structures" type="Node3D" parent="Farm"]
+
+[node name="Cross_01" parent="Farm/Structures" instance=ExtResource("Cross_01")]
+position = Vector3(4, 12.53, -10.65)
+
+[node name="Abattoir" type="Node3D" parent="."]
+
+[node name="Structures" type="Node3D" parent="Abattoir"]
+
+[node name="Tower_01" parent="Abattoir/Structures" instance=ExtResource("Tower_01")]
+position = Vector3(11.9, 0, -12.7)
+
+[node name="GrainSilo_01" parent="Abattoir/Structures" instance=ExtResource("GrainSilo_01")]
+position = Vector3(-16.1, 0, -15)
+
+[node name="GrainSilo_02" parent="Abattoir/Structures" instance=ExtResource("GrainSilo_02")]
+position = Vector3(-21, 0, -17.4)
+
+[node name="Rotor_01" parent="Farm/Structures" instance=ExtResource("Rotor_01")]
+position = Vector3(-20.5, 13, 6)
+
+[node name="LoadingDeck_01" parent="Farm/Structures" instance=ExtResource("LoadingDeck_01")]
+position = Vector3(11.44, 0, -1)
+
+[node name="Ramp_01" parent="Farm/Structures" instance=ExtResource("Ramp_01")]
+position = Vector3(11.44, 0, 8.2)
+
+[node name="Pendant_02" parent="Farm/Lights" instance=ExtResource("Pendant_02")]
+position = Vector3(10.47, 5.13, 3.7)
+
+[node name="LoadingDeck_02" parent="Farm/Structures" instance=ExtResource("LoadingDeck_02")]
+position = Vector3(-11.21, 0, -1.34)
+
+[node name="Ramp_02" parent="Farm/Structures" instance=ExtResource("Ramp_02")]
+position = Vector3(-11.21, 0, 6.1)
+
+[node name="UtilityPost_01" parent="Farm/Structures" instance=ExtResource("UtilityPost_01")]
+position = Vector3(-6.4, 0, 6.5)
+
+[node name="UtilityPost_02" parent="Farm/Structures" instance=ExtResource("UtilityPost_02")]
+position = Vector3(8.8, 0, -5.7)
+
+[node name="UtilityPost_03" parent="Farm/Structures" instance=ExtResource("UtilityPost_03")]
+position = Vector3(-11, 0, 18)
+
+[node name="UtilityPost_04" parent="Farm/Structures" instance=ExtResource("UtilityPost_04")]
+position = Vector3(13, 0, 17)
+
+[node name="Cables" type="Node3D" parent="Farm"]
+
+[node name="Cable_01" parent="Farm/Cables" instance=ExtResource("Cable_01")]
+position = Vector3(-11.88, 6.52, 18)
+
+[node name="Cable_02" parent="Farm/Cables" instance=ExtResource("Cable_02")]
+position = Vector3(-7.28, 6.52, 6.5)
+
+[node name="Cable_03" parent="Farm/Cables" instance=ExtResource("Cable_03")]
+position = Vector3(7.92, 6.52, -5.7)
+
+[node name="Cable_04" parent="Farm/Cables" instance=ExtResource("Cable_04")]
+position = Vector3(-10.03, 6.52, 18)
+
+[node name="Cable_05" parent="Farm/Cables" instance=ExtResource("Cable_05")]
+position = Vector3(-5.43, 6.52, 6.5)
+
+[node name="Cable_06" parent="Farm/Cables" instance=ExtResource("Cable_06")]
+position = Vector3(9.77, 6.52, -5.7)
+
+[node name="Pendant_03" parent="Farm/Lights" instance=ExtResource("Pendant_03")]
+position = Vector3(-5.43, 5.78, 6.5)
+
+[node name="Foliage" type="Node3D" parent="Farm"]
+
+[node name="Tree_01" parent="Farm/Foliage" instance=ExtResource("Tree_01")]
+position = Vector3(-7.8, 0, -6.14)
+
+[node name="Tree_02" parent="Farm/Foliage" instance=ExtResource("Tree_02")]
+position = Vector3(7.5, 0, 10.7)
+
+[node name="Tree_03" parent="Farm/Foliage" instance=ExtResource("Tree_03")]
+position = Vector3(-14.6, 0, 14.7)
+
+[node name="Crates" type="Node3D" parent="Farm"]
+
+[node name="Crate_01" parent="Farm/Crates" instance=ExtResource("Crate_01")]
+position = Vector3(-5, 0, 2)
+
+[node name="Crate_02" parent="Farm/Crates" instance=ExtResource("Crate_02")]
+position = Vector3(-6.7, 0, 2)
+
+[node name="Crate_03" parent="Farm/Crates" instance=ExtResource("Crate_03")]
+position = Vector3(-6.7, 1.7, 2)
+
+[node name="Crate_04" parent="Farm/Crates" instance=ExtResource("Crate_04")]
+position = Vector3(5.5, 0, 6)
+
+[node name="Crate_05" parent="Farm/Crates" instance=ExtResource("Crate_05")]
+position = Vector3(7.2, 0, 6)
+
+[node name="Crate_06" parent="Farm/Crates" instance=ExtResource("Crate_06")]
+position = Vector3(6, 0, -8)
+
+[node name="Crate_07" parent="Farm/Crates" instance=ExtResource("Crate_07")]
+position = Vector3(-1, 0, -8)
+
+[node name="Crate_08" parent="Farm/Crates" instance=ExtResource("Crate_08")]
+position = Vector3(-14, 0, 21)
+
+[node name="Crate_09" parent="Farm/Crates" instance=ExtResource("Crate_09")]
+position = Vector3(-14, 1.7, 21)
+
+[node name="Crate_10" parent="Farm/Crates" instance=ExtResource("Crate_10")]
+position = Vector3(11, 0, 21)
+
+[node name="Crate_11" parent="Farm/Crates" instance=ExtResource("Crate_11")]
+position = Vector3(-13, 0, -7)
+
+[node name="Weeds_01" parent="Farm/Foliage" instance=ExtResource("Weeds_01")]
+position = Vector3(-5, 0, 2)
+
+[node name="Weeds_02" parent="Farm/Foliage" instance=ExtResource("Weeds_02")]
+position = Vector3(6, 0, 6)
+
+[node name="Weeds_03" parent="Farm/Foliage" instance=ExtResource("Weeds_03")]
+position = Vector3(-8, 0, 6)
+
+[node name="Weeds_04" parent="Farm/Foliage" instance=ExtResource("Weeds_04")]
+position = Vector3(12, 0, 12)
+
+[node name="Weeds_05" parent="Farm/Foliage" instance=ExtResource("Weeds_05")]
+position = Vector3(-11, 0, 10)
+
+[node name="Weeds_06" parent="Farm/Foliage" instance=ExtResource("Weeds_06")]
+position = Vector3(-3, 0, -9)
+
+[node name="Weeds_07" parent="Farm/Foliage" instance=ExtResource("Weeds_07")]
+position = Vector3(9, 0, -8)
+
+[node name="Weeds_08" parent="Farm/Foliage" instance=ExtResource("Weeds_08")]
+position = Vector3(5, 0, 20)
+
+[node name="Weeds_09" parent="Farm/Foliage" instance=ExtResource("Weeds_09")]
+position = Vector3(-7, 0, 20)
+
+[node name="Weeds_10" parent="Farm/Foliage" instance=ExtResource("Weeds_10")]
+position = Vector3(1, 0, 21)
+
+[node name="Weeds_11" parent="Farm/Foliage" instance=ExtResource("Weeds_11")]
+position = Vector3(14, 0, 16)
+
+[node name="Weeds_12" parent="Farm/Foliage" instance=ExtResource("Weeds_12")]
+position = Vector3(0, 0, 9)
+
+[node name="Weeds_13" parent="Farm/Foliage" instance=ExtResource("Weeds_13")]
+position = Vector3(-6, 0, 14)
+
+[node name="GateFrame_02" parent="Doors" instance=ExtResource("GateFrame_02")]
+position = Vector3(-4, 0, -45)
+
+[node name="Lights" type="Node3D" parent="Abattoir"]
+
+[node name="Pendant_04" parent="Abattoir/Lights" instance=ExtResource("Pendant_04")]
+position = Vector3(-4, 4.37, -42.82)
+
+[node name="Gate_02" parent="Doors" instance=ExtResource("Gate_02")]
+position = Vector3(-4, 0, -45)
+
+[node name="Window_01" parent="Abattoir/Structures" instance=ExtResource("Window_01")]
+position = Vector3(-15.962, 5.41, -18.95)
+
+[node name="Window_02" parent="Abattoir/Structures" instance=ExtResource("Window_02")]
+position = Vector3(-15.962, 5.41, -25.95)
+
+[node name="Window_03" parent="Abattoir/Structures" instance=ExtResource("Window_03")]
+position = Vector3(-15.962, 5.41, -32.95)
+
+[node name="Window_04" parent="Abattoir/Structures" instance=ExtResource("Window_04")]
+position = Vector3(-15.962, 5.41, -39.95)
+
+[node name="LightWell_01" parent="Abattoir/Lights" instance=ExtResource("LightWell_01")]
+position = Vector3(15.962, 5.41, -18.95)
+
+[node name="LightWell_02" parent="Abattoir/Lights" instance=ExtResource("LightWell_02")]
+position = Vector3(15.962, 5.41, -25.95)
+
+[node name="LightWell_03" parent="Abattoir/Lights" instance=ExtResource("LightWell_03")]
+position = Vector3(15.962, 5.41, -32.95)
+
+[node name="LightWell_04" parent="Abattoir/Lights" instance=ExtResource("LightWell_04")]
+position = Vector3(15.962, 5.41, -39.95)
+
+[node name="LoadingDeck_03" parent="Abattoir/Structures" instance=ExtResource("LoadingDeck_03")]
+position = Vector3(12.61, 0, -28)
+
+[node name="Ramp_03" parent="Abattoir/Structures" instance=ExtResource("Ramp_03")]
+position = Vector3(12.61, 0, -17.5)
+
+[node name="Ramp_04" parent="Abattoir/Structures" instance=ExtResource("Ramp_04")]
+position = Vector3(12.61, 0, -38.5)
+
+[node name="ColdRoom_01" parent="Abattoir/Structures" instance=ExtResource("ColdRoom_01")]
+position = Vector3(-11.74, 0, -26.35)
+
+[node name="Pendant_05" parent="Abattoir/Lights" instance=ExtResource("Pendant_05")]
+position = Vector3(-6.83, 3.6, -26.5)
+
+[node name="Butchery" type="Node3D" parent="Abattoir"]
+
+[node name="CuttingTable_01" parent="Abattoir/Butchery" instance=ExtResource("CuttingTable_01")]
+position = Vector3(0.24, 0, -21.5)
+
+[node name="Carcass_01" parent="Abattoir/Butchery" instance=ExtResource("Carcass_01")]
+position = Vector3(-0.59, 6.75, -21.5)
+
+[node name="Carcass_02" parent="Abattoir/Butchery" instance=ExtResource("Carcass_02")]
+position = Vector3(1.07, 6.75, -21.5)
+
+[node name="CuttingTable_02" parent="Abattoir/Butchery" instance=ExtResource("CuttingTable_02")]
+position = Vector3(2.8, 0, -34.5)
+
+[node name="Carcass_03" parent="Abattoir/Butchery" instance=ExtResource("Carcass_03")]
+position = Vector3(1.97, 6.75, -34.5)
+
+[node name="Carcass_04" parent="Abattoir/Butchery" instance=ExtResource("Carcass_04")]
+position = Vector3(3.63, 6.75, -34.5)
+
+[node name="Column_01" parent="Abattoir/Structures" instance=ExtResource("Column_01")]
+position = Vector3(-5, 0, -16)
+
+[node name="Column_02" parent="Abattoir/Structures" instance=ExtResource("Column_02")]
+position = Vector3(-5, 0, -31)
+
+[node name="Column_03" parent="Abattoir/Structures" instance=ExtResource("Column_03")]
+position = Vector3(-5, 0, -40)
+
+[node name="Column_04" parent="Abattoir/Structures" instance=ExtResource("Column_04")]
+position = Vector3(6.8, 0, -16)
+
+[node name="Column_05" parent="Abattoir/Structures" instance=ExtResource("Column_05")]
+position = Vector3(6.8, 0, -31)
+
+[node name="Column_06" parent="Abattoir/Structures" instance=ExtResource("Column_06")]
+position = Vector3(6.8, 0, -40)
+
+[node name="Hook_01" parent="Abattoir/Butchery" instance=ExtResource("Hook_01")]
+position = Vector3(5, 6.75, -19)
+
+[node name="Hook_02" parent="Abattoir/Butchery" instance=ExtResource("Hook_02")]
+position = Vector3(-5.48, 6.75, -33)
+
+[node name="Hook_03" parent="Abattoir/Butchery" instance=ExtResource("Hook_03")]
+position = Vector3(6, 6.75, -37)
+
+[node name="Pendant_06" parent="Abattoir/Lights" instance=ExtResource("Pendant_06")]
+position = Vector3(1, 6.06, -18)
+
+[node name="Pendant_07" parent="Abattoir/Lights" instance=ExtResource("Pendant_07")]
+position = Vector3(1, 6.06, -32)
+
+[node name="Pendant_08" parent="Abattoir/Lights" instance=ExtResource("Pendant_08")]
+position = Vector3(-1, 6.06, -39)
+
+[node name="Crates" type="Node3D" parent="Abattoir"]
+
+[node name="Crate_12" parent="Abattoir/Crates" instance=ExtResource("Crate_12")]
+position = Vector3(-9, 0, -14)
+
+[node name="Crate_13" parent="Abattoir/Crates" instance=ExtResource("Crate_13")]
+position = Vector3(-9, 1.7, -14)
+
+[node name="Crate_14" parent="Abattoir/Crates" instance=ExtResource("Crate_14")]
+position = Vector3(-10.7, 0, -14)
+
+[node name="Crate_15" parent="Abattoir/Crates" instance=ExtResource("Crate_15")]
+position = Vector3(7, 0, -25)
+
+[node name="Crate_16" parent="Abattoir/Crates" instance=ExtResource("Crate_16")]
+position = Vector3(7, 1.7, -25)
+
+[node name="Crate_17" parent="Abattoir/Crates" instance=ExtResource("Crate_17")]
+position = Vector3(7, 0, -26.7)
+
+[node name="Crate_18" parent="Abattoir/Crates" instance=ExtResource("Crate_18")]
+position = Vector3(-10, 0, -36)
+
+[node name="Crate_19" parent="Abattoir/Crates" instance=ExtResource("Crate_19")]
+position = Vector3(-10, 1.7, -36)
+
+[node name="Crate_20" parent="Abattoir/Crates" instance=ExtResource("Crate_20")]
+position = Vector3(10, 0, -43)
+
+[node name="Crate_21" parent="Abattoir/Crates" instance=ExtResource("Crate_21")]
+position = Vector3(8.3, 0, -43)
+
+[node name="Chapel" type="Node3D" parent="."]
+
+[node name="Structures" type="Node3D" parent="Chapel"]
+
+[node name="Cross_02" parent="Chapel/Structures" instance=ExtResource("Cross_02")]
+position = Vector3(3, 13.52, -86.91)
+
+[node name="Tower_02" parent="Chapel/Structures" instance=ExtResource("Tower_02")]
+position = Vector3(-7.9, 0, -89.1)
+
+[node name="StoneCross_01" parent="Chapel/Structures" instance=ExtResource("StoneCross_01")]
+position = Vector3(-20.8, 0, -52)
+
+[node name="Foliage" type="Node3D" parent="Chapel"]
+
+[node name="Weeds_14" parent="Chapel/Foliage" instance=ExtResource("Weeds_14")]
+position = Vector3(-19, 0, -52)
+
+[node name="Tree_04" parent="Chapel/Foliage" instance=ExtResource("Tree_04")]
+position = Vector3(-16.14, 0, -54)
+
+[node name="StoneCross_02" parent="Chapel/Structures" instance=ExtResource("StoneCross_02")]
+position = Vector3(-20.8, 0, -60.15)
+
+[node name="Weeds_15" parent="Chapel/Foliage" instance=ExtResource("Weeds_15")]
+position = Vector3(-19, 0, -60.15)
+
+[node name="StoneCross_03" parent="Chapel/Structures" instance=ExtResource("StoneCross_03")]
+position = Vector3(-20.8, 0, -68.3)
+
+[node name="Weeds_16" parent="Chapel/Foliage" instance=ExtResource("Weeds_16")]
+position = Vector3(-19, 0, -68.3)
+
+[node name="Tree_05" parent="Chapel/Foliage" instance=ExtResource("Tree_05")]
+position = Vector3(-16.14, 0, -70.3)
+
+[node name="StoneCross_04" parent="Chapel/Structures" instance=ExtResource("StoneCross_04")]
+position = Vector3(-20.8, 0, -76.45)
+
+[node name="Weeds_17" parent="Chapel/Foliage" instance=ExtResource("Weeds_17")]
+position = Vector3(-19, 0, -76.45)
+
+[node name="LanternPillar_01" parent="Chapel/Structures" instance=ExtResource("LanternPillar_01")]
+position = Vector3(-8.7, 0, -56)
+
+[node name="Lights" type="Node3D" parent="Chapel"]
+
+[node name="Pendant_09" parent="Chapel/Lights" instance=ExtResource("Pendant_09")]
+position = Vector3(-8.7, 3.56, -54.565)
+
+[node name="Cables" type="Node3D" parent="Chapel"]
+
+[node name="Cable_07" parent="Chapel/Cables" instance=ExtResource("Cable_07")]
+position = Vector3(-8.7, 5.75, -56)
+
+[node name="LanternPillar_02" parent="Chapel/Structures" instance=ExtResource("LanternPillar_02")]
+position = Vector3(-8.7, 0, -69)
+
+[node name="Pendant_10" parent="Chapel/Lights" instance=ExtResource("Pendant_10")]
+position = Vector3(-8.7, 3.56, -67.565)
+
+[node name="Cable_08" parent="Chapel/Cables" instance=ExtResource("Cable_08")]
+position = Vector3(-8.7, 5.75, -69)
+
+[node name="LanternPillar_03" parent="Chapel/Structures" instance=ExtResource("LanternPillar_03")]
+position = Vector3(-8.7, 0, -81)
+
+[node name="Pendant_11" parent="Chapel/Lights" instance=ExtResource("Pendant_11")]
+position = Vector3(-8.7, 3.56, -79.565)
+
+[node name="Tombstone_01" parent="Chapel/Structures" instance=ExtResource("Tombstone_01")]
+position = Vector3(-12.8, 0, -58)
+
+[node name="Weeds_18" parent="Chapel/Foliage" instance=ExtResource("Weeds_18")]
+position = Vector3(-12.8, 0, -58)
+
+[node name="Tombstone_02" parent="Chapel/Structures" instance=ExtResource("Tombstone_02")]
+position = Vector3(-13.8, 0, -64.96)
+
+[node name="Weeds_19" parent="Chapel/Foliage" instance=ExtResource("Weeds_19")]
+position = Vector3(-13.8, 0, -64.96)
+
+[node name="Tombstone_03" parent="Chapel/Structures" instance=ExtResource("Tombstone_03")]
+position = Vector3(-14.8, 0, -71.92)
+
+[node name="Weeds_20" parent="Chapel/Foliage" instance=ExtResource("Weeds_20")]
+position = Vector3(-14.8, 0, -71.92)
+
+[node name="StoneCross_05" parent="Chapel/Structures" instance=ExtResource("StoneCross_05")]
+position = Vector3(20.8, 0, -52)
+
+[node name="Weeds_21" parent="Chapel/Foliage" instance=ExtResource("Weeds_21")]
+position = Vector3(19, 0, -52)
+
+[node name="Tree_06" parent="Chapel/Foliage" instance=ExtResource("Tree_06")]
+position = Vector3(16.14, 0, -54)
+
+[node name="StoneCross_06" parent="Chapel/Structures" instance=ExtResource("StoneCross_06")]
+position = Vector3(20.8, 0, -60.15)
+
+[node name="Weeds_22" parent="Chapel/Foliage" instance=ExtResource("Weeds_22")]
+position = Vector3(19, 0, -60.15)
+
+[node name="StoneCross_07" parent="Chapel/Structures" instance=ExtResource("StoneCross_07")]
+position = Vector3(20.8, 0, -68.3)
+
+[node name="Weeds_23" parent="Chapel/Foliage" instance=ExtResource("Weeds_23")]
+position = Vector3(19, 0, -68.3)
+
+[node name="Tree_07" parent="Chapel/Foliage" instance=ExtResource("Tree_07")]
+position = Vector3(16.14, 0, -70.3)
+
+[node name="StoneCross_08" parent="Chapel/Structures" instance=ExtResource("StoneCross_08")]
+position = Vector3(20.8, 0, -76.45)
+
+[node name="Weeds_24" parent="Chapel/Foliage" instance=ExtResource("Weeds_24")]
+position = Vector3(19, 0, -76.45)
+
+[node name="LanternPillar_04" parent="Chapel/Structures" instance=ExtResource("LanternPillar_04")]
+position = Vector3(8.7, 0, -56)
+
+[node name="Pendant_12" parent="Chapel/Lights" instance=ExtResource("Pendant_12")]
+position = Vector3(8.7, 3.56, -54.565)
+
+[node name="Cable_09" parent="Chapel/Cables" instance=ExtResource("Cable_09")]
+position = Vector3(8.7, 5.75, -56)
+
+[node name="LanternPillar_05" parent="Chapel/Structures" instance=ExtResource("LanternPillar_05")]
+position = Vector3(8.7, 0, -69)
+
+[node name="Pendant_13" parent="Chapel/Lights" instance=ExtResource("Pendant_13")]
+position = Vector3(8.7, 3.56, -67.565)
+
+[node name="Cable_10" parent="Chapel/Cables" instance=ExtResource("Cable_10")]
+position = Vector3(8.7, 5.75, -69)
+
+[node name="LanternPillar_06" parent="Chapel/Structures" instance=ExtResource("LanternPillar_06")]
+position = Vector3(8.7, 0, -81)
+
+[node name="Pendant_14" parent="Chapel/Lights" instance=ExtResource("Pendant_14")]
+position = Vector3(8.7, 3.56, -79.565)
+
+[node name="Tombstone_04" parent="Chapel/Structures" instance=ExtResource("Tombstone_04")]
+position = Vector3(12.8, 0, -58)
+
+[node name="Weeds_25" parent="Chapel/Foliage" instance=ExtResource("Weeds_25")]
+position = Vector3(12.8, 0, -58)
+
+[node name="Tombstone_05" parent="Chapel/Structures" instance=ExtResource("Tombstone_05")]
+position = Vector3(13.8, 0, -64.96)
+
+[node name="Weeds_26" parent="Chapel/Foliage" instance=ExtResource("Weeds_26")]
+position = Vector3(13.8, 0, -64.96)
+
+[node name="Tombstone_06" parent="Chapel/Structures" instance=ExtResource("Tombstone_06")]
+position = Vector3(14.8, 0, -71.92)
+
+[node name="Weeds_27" parent="Chapel/Foliage" instance=ExtResource("Weeds_27")]
+position = Vector3(14.8, 0, -71.92)
+
+[node name="Tomb_01" parent="Chapel/Structures" instance=ExtResource("Tomb_01")]
+position = Vector3(-4, 0, -62)
+
+[node name="Weeds_28" parent="Chapel/Foliage" instance=ExtResource("Weeds_28")]
+position = Vector3(-4, 0, -60)
+
+[node name="Tomb_02" parent="Chapel/Structures" instance=ExtResource("Tomb_02")]
+position = Vector3(3, 0, -62)
+
+[node name="Weeds_29" parent="Chapel/Foliage" instance=ExtResource("Weeds_29")]
+position = Vector3(3, 0, -60)
+
+[node name="Pendant_15" parent="Chapel/Lights" instance=ExtResource("Pendant_15")]
+position = Vector3(3, 4.6, -85.95)
+
+[node name="Stains" type="Node3D" parent="Farm"]
+
+[node name="BloodPool_01" parent="Farm/Stains" instance=ExtResource("BloodPool_01")]
+position = Vector3(-4, 0, 9)
+
+[node name="BloodPool_02" parent="Farm/Stains" instance=ExtResource("BloodPool_02")]
+position = Vector3(7, 0, 4)
+
+[node name="BloodPool_03" parent="Farm/Stains" instance=ExtResource("BloodPool_03")]
+position = Vector3(-8, 0, -6)
+
+[node name="Stains" type="Node3D" parent="Abattoir"]
+
+[node name="BloodPool_04" parent="Abattoir/Stains" instance=ExtResource("BloodPool_04")]
+position = Vector3(2, 0, -16)
+
+[node name="BloodPool_05" parent="Abattoir/Stains" instance=ExtResource("BloodPool_05")]
+position = Vector3(-6, 0, -28)
+
+[node name="BloodPool_06" parent="Abattoir/Stains" instance=ExtResource("BloodPool_06")]
+position = Vector3(6, 0, -39)
+
+[node name="Stains" type="Node3D" parent="Chapel"]
+
+[node name="BloodPool_07" parent="Chapel/Stains" instance=ExtResource("BloodPool_07")]
+position = Vector3(1, 0, -56)
+
+[node name="BloodPool_08" parent="Chapel/Stains" instance=ExtResource("BloodPool_08")]
+position = Vector3(-7, 0, -73)
+
+[node name="BloodPool_09" parent="Chapel/Stains" instance=ExtResource("BloodPool_09")]
+position = Vector3(6, 0, -65)

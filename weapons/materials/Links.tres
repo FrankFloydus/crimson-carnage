@@ -1,0 +1,18 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://weapons/Surface.gdshader" id="1_v8wqp"]
+[ext_resource type="Texture2D" path="res://weapons/Belt.png" id="2_51vdu"]
+[ext_resource type="Texture2D" path="res://weapons/Blood.png" id="3_lo30h"]
+
+[resource]
+resource_local_to_scene = true
+resource_name = "Links"
+render_priority = 0
+shader = ExtResource("1_v8wqp")
+shader_parameter/skin = ExtResource("2_51vdu")
+shader_parameter/spatter = ExtResource("3_lo30h")
+shader_parameter/lighting = Vector3(0.65, 0.65, 0.65)
+shader_parameter/wet = 0.0
+shader_parameter/motion = 2
+shader_parameter/drive = Vector4(10, 0, 96, 10)
+shader_parameter/lean = 0.0

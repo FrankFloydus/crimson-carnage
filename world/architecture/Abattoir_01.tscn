@@ -1,0 +1,150 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://world/meshes/Abattoir_01.res" id="surface"]
+[ext_resource type="Material" path="res://world/materials/roof.tres" id="mat_0"]
+[ext_resource type="Material" path="res://world/materials/beam.tres" id="mat_1"]
+[ext_resource type="Material" path="res://world/materials/metal.tres" id="mat_2"]
+[ext_resource type="Material" path="res://world/materials/brick.tres" id="mat_3"]
+[ext_resource type="Material" path="res://world/materials/floor.tres" id="mat_4"]
+[ext_resource type="Material" path="res://world/materials/plaster.tres" id="mat_5"]
+[ext_resource type="Material" path="res://world/materials/drain.tres" id="mat_6"]
+[ext_resource type="Material" path="res://world/materials/stone.tres" id="mat_7"]
+
+[sub_resource type="BoxShape3D" id="shape_0"]
+size = Vector3(36, 0.6, 34)
+
+[sub_resource type="BoxShape3D" id="shape_1"]
+size = Vector3(1, 8, 34)
+
+[sub_resource type="BoxShape3D" id="shape_2"]
+size = Vector3(0.24, 2.82, 33.82)
+
+[sub_resource type="BoxShape3D" id="shape_3"]
+size = Vector3(0.63, 7.55, 0.65)
+
+[sub_resource type="BoxShape3D" id="shape_4"]
+size = Vector3(0.63, 7.55, 0.65)
+
+[sub_resource type="BoxShape3D" id="shape_5"]
+size = Vector3(0.63, 7.55, 0.65)
+
+[sub_resource type="BoxShape3D" id="shape_6"]
+size = Vector3(0.63, 7.55, 0.65)
+
+[sub_resource type="BoxShape3D" id="shape_7"]
+size = Vector3(1, 8, 34)
+
+[sub_resource type="BoxShape3D" id="shape_8"]
+size = Vector3(0.24, 2.82, 33.82)
+
+[sub_resource type="BoxShape3D" id="shape_9"]
+size = Vector3(0.63, 7.55, 0.65)
+
+[sub_resource type="BoxShape3D" id="shape_10"]
+size = Vector3(0.63, 7.55, 0.65)
+
+[sub_resource type="BoxShape3D" id="shape_11"]
+size = Vector3(0.63, 7.55, 0.65)
+
+[sub_resource type="BoxShape3D" id="shape_12"]
+size = Vector3(0.63, 7.55, 0.65)
+
+[sub_resource type="BoxShape3D" id="shape_13"]
+size = Vector3(8, 6, 2)
+
+[sub_resource type="BoxShape3D" id="shape_14"]
+size = Vector3(8, 6, 2)
+
+[node name="Abattoir" type="Node3D"]
+
+[node name="Geometry" type="MeshInstance3D" parent="."]
+mesh = ExtResource("surface")
+cast_shadow = 0
+surface_material_override/0 = ExtResource("mat_0")
+surface_material_override/1 = ExtResource("mat_1")
+surface_material_override/2 = ExtResource("mat_2")
+surface_material_override/3 = ExtResource("mat_3")
+surface_material_override/4 = ExtResource("mat_4")
+surface_material_override/5 = ExtResource("mat_5")
+surface_material_override/6 = ExtResource("mat_6")
+surface_material_override/7 = ExtResource("mat_7")
+
+[node name="Collision" type="StaticBody3D" parent="."]
+collision_layer = 1
+collision_mask = 1
+
+[node name="floor_0" type="CollisionShape3D" parent="Collision"]
+position = Vector3(0, -0.3, 0)
+shape = SubResource("shape_0")
+metadata/kind = "floor"
+metadata/floor = true
+
+[node name="brick_1" type="CollisionShape3D" parent="Collision"]
+position = Vector3(-16.5, 4, 0)
+shape = SubResource("shape_1")
+metadata/kind = "brick"
+
+[node name="plaster_2" type="CollisionShape3D" parent="Collision"]
+position = Vector3(-15.95, 1.41, 0)
+shape = SubResource("shape_2")
+metadata/kind = "plaster"
+
+[node name="beam_3" type="CollisionShape3D" parent="Collision"]
+position = Vector3(-15.7, 3.78, 12)
+shape = SubResource("shape_3")
+metadata/kind = "beam"
+
+[node name="beam_4" type="CollisionShape3D" parent="Collision"]
+position = Vector3(-15.7, 3.78, 5)
+shape = SubResource("shape_4")
+metadata/kind = "beam"
+
+[node name="beam_5" type="CollisionShape3D" parent="Collision"]
+position = Vector3(-15.7, 3.78, -2)
+shape = SubResource("shape_5")
+metadata/kind = "beam"
+
+[node name="beam_6" type="CollisionShape3D" parent="Collision"]
+position = Vector3(-15.7, 3.78, -9)
+shape = SubResource("shape_6")
+metadata/kind = "beam"
+
+[node name="brick_7" type="CollisionShape3D" parent="Collision"]
+position = Vector3(16.5, 4, 0)
+shape = SubResource("shape_7")
+metadata/kind = "brick"
+
+[node name="plaster_8" type="CollisionShape3D" parent="Collision"]
+position = Vector3(15.95, 1.41, 0)
+shape = SubResource("shape_8")
+metadata/kind = "plaster"
+
+[node name="beam_9" type="CollisionShape3D" parent="Collision"]
+position = Vector3(15.7, 3.78, 12)
+shape = SubResource("shape_9")
+metadata/kind = "beam"
+
+[node name="beam_10" type="CollisionShape3D" parent="Collision"]
+position = Vector3(15.7, 3.78, 5)
+shape = SubResource("shape_10")
+metadata/kind = "beam"
+
+[node name="beam_11" type="CollisionShape3D" parent="Collision"]
+position = Vector3(15.7, 3.78, -2)
+shape = SubResource("shape_11")
+metadata/kind = "beam"
+
+[node name="beam_12" type="CollisionShape3D" parent="Collision"]
+position = Vector3(15.7, 3.78, -9)
+shape = SubResource("shape_12")
+metadata/kind = "beam"
+
+[node name="stone_13" type="CollisionShape3D" parent="Collision"]
+position = Vector3(-19, 3, -17)
+shape = SubResource("shape_13")
+metadata/kind = "stone"
+
+[node name="stone_14" type="CollisionShape3D" parent="Collision"]
+position = Vector3(19, 3, -17)
+shape = SubResource("shape_14")
+metadata/kind = "stone"

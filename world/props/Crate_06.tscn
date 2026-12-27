@@ -1,0 +1,26 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://world/meshes/Crate_06.res" id="surface"]
+[ext_resource type="Material" path="res://world/materials/crate.tres" id="mat_0"]
+[ext_resource type="Material" path="res://world/materials/contact.tres" id="mat_1"]
+
+[sub_resource type="BoxShape3D" id="shape_0"]
+size = Vector3(1.7, 1.7, 1.7)
+
+[node name="Crate" type="Node3D"]
+
+[node name="Geometry" type="MeshInstance3D" parent="."]
+mesh = ExtResource("surface")
+cast_shadow = 0
+surface_material_override/0 = ExtResource("mat_0")
+surface_material_override/1 = ExtResource("mat_1")
+
+[node name="Collision" type="StaticBody3D" parent="."]
+collision_layer = 1
+collision_mask = 1
+metadata/kind = "crate"
+
+[node name="crate_0" type="CollisionShape3D" parent="Collision"]
+position = Vector3(0, 0.85, 0)
+shape = SubResource("shape_0")
+metadata/kind = "crate"
